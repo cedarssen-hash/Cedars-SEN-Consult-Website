@@ -49,7 +49,7 @@ export default async function ProgrammeDetailPage({ params }: ProgrammePageProps
           <h1>{programme.title}</h1>
           <p>{programme.summary}</p>
           <div className="button-row">
-            <ButtonLink href="/#contact">Ask Cedars about this programme</ButtonLink>
+            <ButtonLink href="/contact">Ask Cedars about this programme</ButtonLink>
             <ButtonLink href="/programmes" variant="secondary">
               All programmes
             </ButtonLink>
@@ -79,7 +79,7 @@ export default async function ProgrammeDetailPage({ params }: ProgrammePageProps
                 No dates, speakers, locations or registration links are
                 published here yet. These details will be added when confirmed.
               </p>
-              <ButtonLink href="/#contact">Contact Cedars</ButtonLink>
+              <ButtonLink href="/contact">Contact Cedars</ButtonLink>
             </aside>
           </div>
         </Container>

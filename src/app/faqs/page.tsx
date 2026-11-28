@@ -37,7 +37,7 @@ export default function FaqsPage() {
                 If you need more information, use the contact options to ask
                 Cedars.
               </p>
-              <ButtonLink href="/#contact" variant="secondary">
+              <ButtonLink href="/contact" variant="secondary">
                 Contact Cedars
               </ButtonLink>
             </div>

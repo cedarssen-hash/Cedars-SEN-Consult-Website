@@ -15,7 +15,7 @@ export function Footer() {
               <Link href="/about">About</Link>
               <Link href="/services">Services</Link>
               <Link href="/faqs">FAQs</Link>
-              <Link href="/#contact">Contact</Link>
+              <Link href="/contact">Contact</Link>
             </nav>
           </div>
           <p className="footer-note">

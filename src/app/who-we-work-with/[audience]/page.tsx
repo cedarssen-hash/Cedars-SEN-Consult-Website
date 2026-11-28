@@ -49,7 +49,7 @@ export default async function AudienceDetailPage({ params }: AudiencePageProps) 
           <h1>{audience.title}</h1>
           <p>{audience.intro}</p>
           <div className="button-row">
-            <ButtonLink href="/#contact">Contact Cedars</ButtonLink>
+            <ButtonLink href="/contact">Contact Cedars</ButtonLink>
             <ButtonLink href="/services" variant="secondary">
               Explore services
             </ButtonLink>
@@ -72,7 +72,7 @@ export default async function AudienceDetailPage({ params }: AudiencePageProps) 
                 </span>
                 <h2>{area.title}</h2>
                 <p>{area.description}</p>
-                <Link className="card-link" href="/#contact">
+                <Link className="card-link" href="/contact">
                   Ask about this area <span aria-hidden="true">→</span>
                 </Link>
               </article>

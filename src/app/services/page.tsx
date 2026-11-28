@@ -52,7 +52,7 @@ export default function ServicesPage() {
                 records in a general enquiry.
               </p>
             </div>
-            <ButtonLink href="/#contact">
+            <ButtonLink href="/contact">
               Contact Cedars
             </ButtonLink>
           </div>

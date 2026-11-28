@@ -57,7 +57,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
           <h1>{service.title}</h1>
           <p className="service-detail-summary">{service.summary}</p>
           <div className="button-row">
-            <ButtonLink href="/#contact">Ask Cedars about this service</ButtonLink>
+            <ButtonLink href="/contact">Ask Cedars about this service</ButtonLink>
             <ButtonLink href="/services" variant="secondary">
               All services
             </ButtonLink>
@@ -97,7 +97,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                 Cedars can provide current details about this service and the
                 next steps for making an enquiry.
               </p>
-              <ButtonLink href="/#contact">Contact Cedars</ButtonLink>
+              <ButtonLink href="/contact">Contact Cedars</ButtonLink>
               <a href={whatsappUrl}>Chat on WhatsApp</a>
             </aside>
           </div>

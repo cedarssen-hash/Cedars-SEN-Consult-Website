@@ -49,7 +49,7 @@ export default function WhoWeWorkWithPage() {
             ))}
           </div>
           <div className="section-action">
-            <ButtonLink href="/#contact" variant="secondary">
+            <ButtonLink href="/contact" variant="secondary">
               Contact Cedars
             </ButtonLink>
           </div>

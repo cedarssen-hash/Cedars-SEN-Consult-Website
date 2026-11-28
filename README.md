@@ -8,7 +8,7 @@ This repository is dedicated to the public website. It is separate from the prof
 
 ## Current status
 
-**Phase 4 — content pages.** The homepage, eight service detail pages, About page, audience pages, programme pages and FAQs are in place. Details that have not been confirmed are clearly directed to Cedars for follow-up.
+**Phase 5 — contact and integrations.** The contact page, general and institutional enquiry forms, server-side email endpoint, direct contact links and floating WhatsApp control are in place. Real email delivery requires the private Resend settings listed in `.env.example`; the street address is omitted until verified.
 
 ## Project documents
 
@@ -31,6 +31,10 @@ Read [AGENTS.md](./AGENTS.md), then review the requirements in `docs/`:
 5. Open `http://localhost:3000` in your browser.
 
 Useful checks are `pnpm lint`, `pnpm typecheck`, and `pnpm build`.
+
+## Email form setup
+
+The contact form sends enquiries through Resend from the server. Before real submissions can be delivered, configure `RESEND_API_KEY`, `CONTACT_FROM_EMAIL` (a sender address verified with Resend), and `CONTACT_TO_EMAIL` in the hosting environment. Keep the API key private and never add it to browser code or commit it. Without these settings, visitors are directed to email or WhatsApp instead.
 
 ## Contact information supplied
 

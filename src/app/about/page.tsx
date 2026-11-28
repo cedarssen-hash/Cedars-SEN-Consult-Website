@@ -96,7 +96,7 @@ export default function AboutPage() {
         <Container>
           <h2>Would you like to learn more?</h2>
           <p>Contact Cedars to ask about the organisation and its services.</p>
-          <ButtonLink href="/#contact">Contact Cedars</ButtonLink>
+          <ButtonLink href="/contact">Contact Cedars</ButtonLink>
         </Container>
       </section>
     </div>

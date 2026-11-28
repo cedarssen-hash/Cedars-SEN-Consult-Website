@@ -263,7 +263,7 @@ export default function HomePage() {
               </p>
             </div>
             <div className="contact-actions">
-              <ButtonLink href="#contact">Contact Cedars</ButtonLink>
+              <ButtonLink href="/contact">Contact Cedars</ButtonLink>
               <ButtonLink href={whatsappUrl} variant="secondary">
                 Chat on WhatsApp
               </ButtonLink>
