@@ -34,10 +34,10 @@ Useful checks are `pnpm lint`, `pnpm typecheck`, and `pnpm build`.
 
 ## Contact information supplied
 
-- Email: Cedars.sen@gmail.com
+- Email: cedars.sen@gmail.com
 - Phone: +234 813 561 8486
 - WhatsApp: https://wa.me/2348135618486
-- Address supplied: Suite 3, Legislative Arcade, Irewoladed, New Yidi Road, Ilorin, Kwara State, Nigeria. Verify spelling and exact location before publication or map embedding.
+- Address supplied: Suite 3, Legislative Arcade, Irewolede, New Yidi Road, Ilorin, Kwara State, Nigeria. Verify spelling and exact location before publication or map embedding.
 
 Do not publish placeholders as facts. Do not invent credentials, partnerships, testimonials, statistics, clinical tools, or programme dates. Never collect sensitive child medical or developmental records through general enquiry forms.
 
