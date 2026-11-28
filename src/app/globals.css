@@ -458,6 +458,209 @@ h1 {
   }
 }
 
+/* About, audience, programme and FAQ pages */
+.content-page-hero {
+  background:
+    radial-gradient(circle at 86% 30%, rgb(169 189 168 / 32%), transparent 28%),
+    linear-gradient(120deg, var(--cedars-warm), #f2f5ef);
+  padding-block: clamp(3.5rem, 7vw, 6rem);
+}
+
+.content-page-hero h1 {
+  max-width: 850px;
+  font-size: clamp(2.5rem, 5.6vw, 4.7rem);
+}
+
+.content-page-hero > .container > p:last-child {
+  max-width: 720px;
+  margin: 1rem 0 0;
+  color: var(--cedars-muted);
+  font-size: 1.1rem;
+}
+
+.content-page-hero .breadcrumbs {
+  margin-bottom: 2rem;
+}
+
+.content-page-columns,
+.programme-detail-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 0.65fr);
+  align-items: start;
+  gap: clamp(2rem, 6vw, 5rem);
+}
+
+.content-body {
+  max-width: 680px;
+  color: var(--cedars-muted);
+}
+
+.content-note-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+  border: 1px solid var(--cedars-border);
+  border-radius: 1rem;
+  background: var(--cedars-warm);
+  padding: 1.5rem;
+}
+
+.content-note-card h2 {
+  margin: 0;
+  color: var(--cedars-forest-deep);
+  font-family: Poppins, Inter, Arial, sans-serif;
+  font-size: 1.4rem;
+}
+
+.content-note-card p {
+  margin: 0;
+  color: var(--cedars-muted);
+}
+
+.content-focus-section,
+.programme-index-section,
+.faqs-page-section {
+  background: #f0f4ef;
+  padding-block: clamp(3.5rem, 7vw, 5.5rem);
+}
+
+.content-highlight-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.content-highlight-grid > article {
+  display: flex;
+  min-height: 230px;
+  flex-direction: column;
+  align-items: flex-start;
+  border: 1px solid var(--cedars-border);
+  border-radius: 0.9rem;
+  background: var(--cedars-white);
+  padding: 1.5rem;
+  box-shadow: 0 12px 34px rgb(16 59 43 / 4%);
+}
+
+.content-highlight-grid h2,
+.content-highlight-grid h3 {
+  margin: 1rem 0 0.55rem;
+  color: var(--cedars-forest-deep);
+  font-family: Poppins, Inter, Arial, sans-serif;
+  font-size: 1.1rem;
+  line-height: 1.3;
+}
+
+.content-highlight-grid p {
+  margin: 0;
+  color: var(--cedars-muted);
+  font-size: 0.92rem;
+}
+
+.content-highlight-grid .card-link {
+  margin-top: auto;
+  padding-top: 1.2rem;
+}
+
+.content-page-cta {
+  background: var(--cedars-forest-deep);
+  padding-block: clamp(3rem, 6vw, 4.5rem);
+  color: var(--cedars-white);
+}
+
+.content-page-cta h2 {
+  margin: 0;
+  color: var(--cedars-white);
+  font-family: Poppins, Inter, Arial, sans-serif;
+  font-size: clamp(1.8rem, 4vw, 2.7rem);
+}
+
+.content-page-cta p {
+  margin: 0.6rem 0 1.2rem;
+  color: #e0e9e1;
+}
+
+.audience-index-section {
+  background: var(--cedars-white);
+}
+
+.audience-index-card h2 {
+  font-size: 1.25rem;
+}
+
+.audience-detail-section {
+  background: var(--cedars-white);
+}
+
+.audience-detail-section .service-privacy-note {
+  max-width: 780px;
+  margin-top: 1.5rem;
+}
+
+.programme-index-section .programme-card h2 {
+  margin: 1rem 0 0.55rem;
+  color: var(--cedars-forest-deep);
+  font-family: Poppins, Inter, Arial, sans-serif;
+  font-size: 1.4rem;
+  line-height: 1.25;
+}
+
+.programme-detail-section {
+  background: var(--cedars-white);
+}
+
+.programme-detail-list {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0;
+  padding-left: 1.25rem;
+  color: var(--cedars-muted);
+}
+
+.programme-detail-list li::marker {
+  color: var(--cedars-forest);
+}
+
+.programme-event-note .eyebrow {
+  margin-bottom: 0;
+}
+
+.faq-page-layout {
+  display: grid;
+  grid-template-columns: minmax(240px, 0.75fr) minmax(0, 1.25fr);
+  align-items: start;
+  gap: clamp(2rem, 6vw, 5rem);
+}
+
+@media (max-width: 850px) {
+  .content-page-columns,
+  .programme-detail-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(240px, 0.7fr);
+    gap: 2rem;
+  }
+
+  .content-highlight-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .content-page-columns,
+  .programme-detail-layout,
+  .faq-page-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .content-highlight-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .content-highlight-grid > article {
+    min-height: 0;
+  }
+}
+
 /* Services overview and detail pages */
 .services-page-hero,
 .service-detail-hero {

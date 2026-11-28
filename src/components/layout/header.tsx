@@ -7,11 +7,11 @@ import { ButtonLink } from "@/components/ui/button-link";
 import { Container } from "@/components/ui/container";
 
 const navigation = [
-  { href: "/#about", label: "About" },
+  { href: "/about", label: "About" },
   { href: "/services", label: "Services" },
-  { href: "/#who-we-work-with", label: "Who We Work With" },
-  { href: "/#programmes", label: "Programmes" },
-  { href: "/#faqs", label: "FAQs" },
+  { href: "/who-we-work-with", label: "Who We Work With" },
+  { href: "/programmes", label: "Programmes" },
+  { href: "/faqs", label: "FAQs" },
   { href: "/#contact", label: "Contact" },
 ];
 

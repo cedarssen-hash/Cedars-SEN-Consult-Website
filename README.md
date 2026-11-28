@@ -8,7 +8,7 @@ This repository is dedicated to the public website. It is separate from the prof
 
 ## Current status
 
-**Phase 3 — services.** The homepage, services overview and eight service detail pages are in place. Service-specific details that have not been confirmed are clearly directed to Cedars for follow-up.
+**Phase 4 — content pages.** The homepage, eight service detail pages, About page, audience pages, programme pages and FAQs are in place. Details that have not been confirmed are clearly directed to Cedars for follow-up.
 
 ## Project documents
 

@@ -4,6 +4,8 @@ import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { ServiceCard } from "@/components/services/service-card";
 import { services } from "@/data/services";
+import { faqs } from "@/data/faqs";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Home",
@@ -16,19 +18,19 @@ const audiences = [
     title: "Parents and Families",
     description:
       "Explore support options, learn how to get started and find a way to contact Cedars.",
-    href: "#contact",
+    href: "/who-we-work-with/families",
   },
   {
     title: "Schools",
     description:
       "Find information about SEN support, teacher training and school consultancy.",
-    href: "#contact",
+    href: "/who-we-work-with/schools",
   },
   {
     title: "Hospitals and Healthcare Institutions",
     description:
       "Learn about the assessment, therapy and consultation services listed by Cedars.",
-    href: "#contact",
+    href: "/who-we-work-with/hospitals",
   },
 ];
 
@@ -38,24 +40,6 @@ const supportSteps = [
   "Assessment and planning, where appropriate",
   "Intervention and support",
   "Review and ongoing guidance, where appropriate",
-];
-
-const faqs = [
-  {
-    question: "What services does Cedars offer?",
-    answer:
-      "Services listed for Cedars include behavioural assessment and therapy, communication and language therapy, assessment services, Parent Management Training, special educational needs support, teacher training, consultation, and school consultancy and SEN facility setup.",
-  },
-  {
-    question: "Who can contact Cedars?",
-    answer:
-      "The website is for parents and families, K–12 schools, and children's hospitals and healthcare institutions seeking information about Cedars' services.",
-  },
-  {
-    question: "Should I send my child's medical or developmental records in a general enquiry?",
-    answer:
-      "No. Please do not send sensitive child medical or developmental records through a general enquiry or WhatsApp message.",
-  },
 ];
 
 const whatsappUrl =
@@ -174,9 +158,9 @@ export default function HomePage() {
                 <span className="audience-accent" aria-hidden="true" />
                 <h3>{audience.title}</h3>
                 <p>{audience.description}</p>
-                <a className="card-link" href={audience.href}>
+                <Link className="card-link" href={audience.href}>
                   Ask about this support <span aria-hidden="true">→</span>
-                </a>
+                </Link>
               </article>
             ))}
           </div>
@@ -216,9 +200,9 @@ export default function HomePage() {
                 A parent-focused webinar programme about child development,
                 behaviour, parenting and related topics.
               </p>
-              <a className="card-link" href="#contact">
-                Ask about the programme <span aria-hidden="true">→</span>
-              </a>
+              <Link className="card-link" href="/programmes/parents-playbook">
+                Learn about the programme <span aria-hidden="true">→</span>
+              </Link>
             </article>
             <article className="programme-card programme-card--outreach">
               <p className="programme-kicker">Community awareness</p>
@@ -227,9 +211,9 @@ export default function HomePage() {
                 An awareness and community outreach initiative that offers
                 information and free consultation opportunities.
               </p>
-              <a className="card-link" href="#contact">
-                Ask about the programme <span aria-hidden="true">→</span>
-              </a>
+              <Link className="card-link" href="/programmes/quarterly-outreach">
+                Learn about the programme <span aria-hidden="true">→</span>
+              </Link>
             </article>
           </div>
           <p className="programme-disclaimer">
@@ -251,8 +235,8 @@ export default function HomePage() {
                 For questions about a specific service or how to begin, contact
                 Cedars directly.
               </p>
-              <ButtonLink href="#faqs" variant="secondary">
-                Explore these questions
+              <ButtonLink href="/faqs" variant="secondary">
+                More questions
               </ButtonLink>
             </div>
             <div className="faq-list">
