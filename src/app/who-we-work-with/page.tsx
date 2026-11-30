@@ -4,11 +4,13 @@ import { ButtonLink } from "@/components/ui/button-link";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { audiences } from "@/data/audiences";
+import { canonicalMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Who We Work With",
   description:
     "Information for families, schools, children's hospitals and healthcare institutions about Cedars Special Needs Consult.",
+  ...canonicalMetadata("/who-we-work-with"),
 };
 
 export default function WhoWeWorkWithPage() {

@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import { ContactForm } from "@/components/contact/contact-form";
 import { Container } from "@/components/ui/container";
+import { canonicalMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Contact Cedars",
   description: "Contact Cedars Special Needs Consult by email, phone, WhatsApp or the enquiry forms.",
+  ...canonicalMetadata("/contact"),
 };
 
 const whatsappUrl =

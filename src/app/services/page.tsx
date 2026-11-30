@@ -4,11 +4,13 @@ import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { ServiceCard } from "@/components/services/service-card";
 import { services } from "@/data/services";
+import { canonicalMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Services",
   description:
     "Explore the assessment, therapy, educational support, training and consultation services listed by Cedars Special Needs Consult.",
+  ...canonicalMetadata("/services"),
 };
 
 export default function ServicesPage() {

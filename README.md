@@ -8,7 +8,7 @@ This repository is dedicated to the public website. It is separate from the prof
 
 ## Current status
 
-**Phase 5 — contact and integrations.** The contact page, general and institutional enquiry forms, server-side email endpoint, direct contact links and floating WhatsApp control are in place. Real email delivery requires the private Resend settings listed in `.env.example`; the street address is omitted until verified.
+**Phase 6 — resources, privacy and SEO foundations.** The resources landing page and article template, privacy notice draft, metadata, generated social preview image, sitemap and robots routes are in place. Add `SITE_URL` after the production domain is confirmed. The privacy wording needs review before publication.
 
 ## Project documents
 
@@ -35,6 +35,8 @@ Useful checks are `pnpm lint`, `pnpm typecheck`, and `pnpm build`.
 ## Email form setup
 
 The contact form sends enquiries through Resend from the server. Before real submissions can be delivered, configure `RESEND_API_KEY`, `CONTACT_FROM_EMAIL` (a sender address verified with Resend), and `CONTACT_TO_EMAIL` in the hosting environment. Keep the API key private and never add it to browser code or commit it. Without these settings, visitors are directed to email or WhatsApp instead.
+
+For production SEO URLs, set `SITE_URL` to Cedars' confirmed HTTPS website address. This enables absolute canonical links and the production sitemap/robots sitemap reference. Leave it unset until the domain is confirmed.
 
 ## Contact information supplied
 

@@ -5,6 +5,7 @@ import { ButtonLink } from "@/components/ui/button-link";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { audiences, getAudience } from "@/data/audiences";
+import { canonicalMetadata } from "@/lib/seo";
 
 type AudiencePageProps = {
   params: Promise<{ audience: string }>;
@@ -22,6 +23,7 @@ export async function generateMetadata({ params }: AudiencePageProps): Promise<M
     ? {
         title: audience.title,
         description: `${audience.summary} Learn about Cedars Special Needs Consult in Ilorin.`,
+        ...canonicalMetadata(`/who-we-work-with/${audience.slug}`),
       }
     : { title: "Information not found" };
 }

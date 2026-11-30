@@ -6,6 +6,7 @@ import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { ServiceCard } from "@/components/services/service-card";
 import { getRelatedServices, getService, services } from "@/data/services";
+import { canonicalMetadata } from "@/lib/seo";
 
 const whatsappUrl =
   "https://wa.me/2348135618486?text=Hello%20Cedars%20Special%20Needs%20Consult%2C%20I%20would%20like%20to%20make%20an%20enquiry.";
@@ -29,6 +30,7 @@ export async function generateMetadata({ params }: ServicePageProps): Promise<Me
   return {
     title: service.title,
     description: `${service.summary} Learn about this service from Cedars Special Needs Consult in Ilorin.`,
+    ...canonicalMetadata(`/services/${service.slug}`),
   };
 }
 

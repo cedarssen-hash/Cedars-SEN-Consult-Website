@@ -11,6 +11,7 @@ const navigation = [
   { href: "/services", label: "Services" },
   { href: "/who-we-work-with", label: "Who We Work With" },
   { href: "/programmes", label: "Programmes" },
+  { href: "/resources", label: "Resources" },
   { href: "/faqs", label: "FAQs" },
   { href: "/contact", label: "Contact" },
 ];

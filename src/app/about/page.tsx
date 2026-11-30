@@ -3,11 +3,13 @@ import Link from "next/link";
 import { ButtonLink } from "@/components/ui/button-link";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
+import { canonicalMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "About Cedars",
   description:
     "Learn about Cedars Special Needs Consult and the children, families, schools and healthcare institutions it supports.",
+  ...canonicalMetadata("/about"),
 };
 
 export default function AboutPage() {

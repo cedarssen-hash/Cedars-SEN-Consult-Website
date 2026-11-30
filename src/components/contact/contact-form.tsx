@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
+import Link from "next/link";
 import { enquiryTypes } from "@/lib/contact";
 
 type ContactFormProps = { kind: "general" | "institutional" };
@@ -175,7 +176,9 @@ export function ContactForm({ kind }: ContactFormProps) {
 
       <label className="contact-consent">
         <input checked={values.consent} onChange={(event) => update("consent", event.target.checked)} required type="checkbox" />
-        <span>I agree that Cedars may use these contact details to respond to my enquiry.</span>
+        <span>
+          I agree that Cedars may use these contact details to respond to my enquiry. Read the <Link href="/privacy-policy">privacy notice (draft)</Link>.
+        </span>
       </label>
       {errorFor("consent") && <span className="field-error">{errorFor("consent")}</span>}
 

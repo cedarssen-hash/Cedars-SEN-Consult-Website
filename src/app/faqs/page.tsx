@@ -3,11 +3,13 @@ import { ButtonLink } from "@/components/ui/button-link";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { faqs } from "@/data/faqs";
+import { canonicalMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Frequently Asked Questions",
   description:
     "Answers to common questions about Cedars Special Needs Consult, its services, programmes and how to make an enquiry.",
+  ...canonicalMetadata("/faqs"),
 };
 
 export default function FaqsPage() {

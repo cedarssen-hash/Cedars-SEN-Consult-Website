@@ -3,11 +3,13 @@ import Link from "next/link";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { programmes } from "@/data/programmes";
+import { canonicalMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Programmes",
   description:
     "Learn about The Parent's Playbook and Quarterly Outreach programmes from Cedars Special Needs Consult.",
+  ...canonicalMetadata("/programmes"),
 };
 
 export default function ProgrammesPage() {

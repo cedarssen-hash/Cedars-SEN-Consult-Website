@@ -5,12 +5,14 @@ import { SectionHeading } from "@/components/ui/section-heading";
 import { ServiceCard } from "@/components/services/service-card";
 import { services } from "@/data/services";
 import { faqs } from "@/data/faqs";
+import { canonicalMetadata } from "@/lib/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Home",
   description:
     "Professional assessment, behavioural and developmental support, educational services and guidance for children, families, schools and healthcare institutions in Ilorin.",
+  ...canonicalMetadata("/"),
 };
 
 const audiences = [

@@ -5,6 +5,7 @@ import { ButtonLink } from "@/components/ui/button-link";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { getProgramme, programmes } from "@/data/programmes";
+import { canonicalMetadata } from "@/lib/seo";
 
 type ProgrammePageProps = {
   params: Promise<{ slug: string }>;
@@ -22,6 +23,7 @@ export async function generateMetadata({ params }: ProgrammePageProps): Promise<
     ? {
         title: programme.title,
         description: programme.summary,
+        ...canonicalMetadata(`/programmes/${programme.slug}`),
       }
     : { title: "Programme not found" };
 }
