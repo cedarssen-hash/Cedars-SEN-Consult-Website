@@ -8,7 +8,7 @@ This repository is dedicated to the public website. It is separate from the prof
 
 ## Current status
 
-**Phase 6 — resources, privacy and SEO foundations.** The resources landing page and article template, privacy notice draft, metadata, generated social preview image, sitemap and robots routes are in place. Add `SITE_URL` after the production domain is confirmed. The privacy wording needs review before publication.
+**Phase 7 — quality review and deployment preparation.** Code checks are being run and deployment guidance is in [docs/DEPLOYMENT-PREPARATION.md](./docs/DEPLOYMENT-PREPARATION.md). Browser-based visual and interaction checks are blocked because the local preview is unreachable from the available browser tools.
 
 ## Project documents
 
@@ -21,6 +21,7 @@ Read [AGENTS.md](./AGENTS.md), then review the requirements in `docs/`:
 - [Technical requirements](./docs/TECHNICAL-REQUIREMENTS.md)
 - [Phase plan](./docs/PHASE-PLAN.md)
 - [Acceptance criteria](./docs/ACCEPTANCE-CRITERIA.md)
+- [Deployment preparation](./docs/DEPLOYMENT-PREPARATION.md)
 
 ## Run the foundation locally
 
