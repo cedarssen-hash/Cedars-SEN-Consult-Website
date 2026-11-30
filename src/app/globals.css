@@ -9,6 +9,7 @@
   --cedars-warm: #f7f6f0;
   --cedars-white: #ffffff;
   --cedars-ink: #202923;
+  --cedars-amber: #ffcc33;
   --cedars-muted: #59655d;
   --cedars-border: #dce4dc;
   --content-width: 1160px;
@@ -841,7 +842,7 @@ h1 {
 
 .content-page-cta h2 {
   margin: 0;
-  color: var(--cedars-white);
+  color: var(--cedars-amber);
   font-family: Poppins, Inter, Arial, sans-serif;
   font-size: clamp(1.8rem, 4vw, 2.7rem);
 }
@@ -974,12 +975,12 @@ h1 {
 }
 
 .services-page-contact .eyebrow {
-  color: #c6d8c8;
+  color: var(--cedars-amber);
 }
 
 .services-page-contact h2 {
   margin: 0;
-  color: var(--cedars-white);
+  color: var(--cedars-amber);
   font-family: Poppins, Inter, Arial, sans-serif;
   font-size: clamp(1.7rem, 3vw, 2.5rem);
   line-height: 1.2;
@@ -1317,7 +1318,7 @@ h1 {
 .home-intro .text-link {
   flex: 0 0 auto;
   margin: 0;
-  color: var(--cedars-white);
+  color: var(--cedars-amber);
 }
 
 .home-section {
@@ -1407,13 +1408,13 @@ h1 {
 }
 
 .about-copy .eyebrow {
-  color: #c6d8c8;
+  color: var(--cedars-amber);
 }
 
 .about-copy h2,
 .contact-card h2 {
   margin: 0;
-  color: var(--cedars-white);
+  color: var(--cedars-amber);
   font-size: clamp(2rem, 4.2vw, 3.5rem);
   letter-spacing: -0.04em;
 }
@@ -1646,7 +1647,7 @@ h1 {
 }
 
 .contact-card .eyebrow {
-  color: #c6d8c8;
+  color: var(--cedars-amber);
 }
 
 .contact-card h2 {
