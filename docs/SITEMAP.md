@@ -20,7 +20,49 @@ Header calls to action: **Book a Consultation** and **Chat on WhatsApp**.
 12. Footer.
 
 ## About Us
-Organisation profile, approach, values, mission/vision (draft wording requires approval), and verified team profiles only when supplied.
+Who We Are
+
+Cedars Special Needs Consult is an educational and developmental intervention organisation with seven years of experience supporting children and individuals with Special Educational Needs (SEN), developmental differences, learning difficulties and behavioural challenges.
+
+We work with families, educational institutions and healthcare professionals to deliver personalised, evidence-based interventions that promote meaningful learning, development and independence.
+
+Whether an individual experiences difficulties with emotional regulation, communication, social development or academic performance, our team provides targeted support tailored to their unique needs.
+
+We look beyond presenting symptoms to understand the underlying developmental and learning needs of each individual, helping them overcome barriers, build essential skills and reach their full potential.
+
+### Our Mission
+
+To eliminate barriers to learning for children and individuals with special educational needs through personalised therapy, targeted educational interventions and compassionate advocacy.
+
+### Our Approach
+
+Our approach brings together assessment, therapy, parental empowerment and inclusive education to create a coordinated support system around every learner.
+
+Present the following five interconnected principles:
+
+**Understand**
+
+Identify individual strengths, challenges and developmental needs.
+
+**Intervene**
+
+Deliver personalised therapy and targeted educational support.
+
+**Empower**
+
+Equip parents, teachers and caregivers with practical skills to support development.
+
+**Collaborate**
+
+Build coordinated support across homes, schools and healthcare settings.
+
+**Promote Growth**
+
+Support meaningful progress, participation and independence.
+
+Use existing website components and appropriate icons to present these principles.
+
+
 
 ## Services overview and detail pages
 Create an overview page and dedicated pages for:
