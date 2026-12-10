@@ -9,14 +9,14 @@ Suggested copy: “Cedars Special Needs Consult provides professional assessment
 Primary CTA: Book a Consultation. Secondary CTA: Explore Our Services.
 
 ## Service pages
-Create dedicated content for all eight service areas listed in the project brief. Explain what the service is, who it may support, what it may involve, Cedars' confirmed approach, FAQs, related services, and how to enquire.
+Create content for the four service categories and their individual offerings as defined in SITEMAP.md (Therapy & Intervention; PMT & Workshops; Assessment; Inclusion Consulting & IEP Development). Each category page explains what each service is, who it may support, what it may involve, Cedars' confirmed approach, related services, and how to enquire. Keep the Assessment wording exactly: “Autism, ADHD, Dyslexia and other learning difficulty assessment.”
 
 ## About
-Include organisation profile, approach, values, mission, vision, and team information only when approved/verified. Mission and vision in the project brief are drafts, not official statements.
+Include organisation profile, approach, values, mission, vision, and team information only when approved/verified. The mission in SITEMAP.md is approved; the vision is still a draft and must not be published as official until approved.
 
 ## Audience content
 Families: explain support, how to enquire, and what information is useful for an initial conversation. Do not request confidential medical records via the public form.
-Schools: explain SEN support, teacher training, behavioural support, consultancy, and SEN facility setup.
+Schools: explain Inclusion Consulting & IEP Development — school retainers, IEP development, in-house SEN unit setup, and teacher training & staff capacity development.
 Hospitals/healthcare: explain relevant services and potential consultation/collaboration pathways without implying existing partnerships.
 
 ## Programmes
@@ -36,7 +36,7 @@ Categories: Child Development; Behaviour and Parenting; Autism and Neurodevelopm
 Email: Cedars.sen@gmail.com
 Phone: +234 813 561 8486
 WhatsApp: https://wa.me/2348135618486
-Address supplied: Suite 3, Legislative Arcade, Irewoladed, New Yidi Road, Ilorin, Kwara State, Nigeria. Verify spelling and precise location before publication.
+Address: Suite 3, Legislative Arcade, Irewolede, New Yidi Road, Ilorin, Kwara State, Nigeria. Spelling confirmed; confirm precise building location before map embedding.
 
 ## Content approvals needed
-Official mission/vision/values; exact address and map location; social links; verified team details and photos; approved service descriptions and scope; booking method; programme details; testimonials and permissions; image licences; privacy and safeguarding wording.
+Official vision and values; exact map location; social links; verified team details and photos; approved service descriptions and scope; booking method; programme details; testimonials and permissions; image licences; privacy and safeguarding wording.

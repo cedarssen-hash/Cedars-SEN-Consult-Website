@@ -9,7 +9,7 @@ Header calls to action: **Book a Consultation** and **Chat on WhatsApp**.
 1. Header/navigation.
 2. Hero headline: “Every Child Is Unique. Every Child Deserves the Opportunity to Thrive.”
 3. Trust/service introduction: family-centred support, school partnerships, healthcare collaboration. Do not invent statistics or claims.
-4. Services cards for all eight service areas.
+4. Service cards for the four service categories (Therapy & Intervention; PMT & Workshops; Assessment; Inclusion Consulting & IEP Development).
 5. About Cedars introduction.
 6. Who We Work With: families, K–12 schools, children's hospitals/healthcare institutions.
 7. How support may work: Reach Out → Initial Consultation → Assessment and Planning (where appropriate) → Intervention and Support → Review/Ongoing Guidance (where appropriate).
@@ -60,7 +60,7 @@ Build coordinated support across homes, schools and healthcare settings.
 
 Support meaningful progress, participation and independence.
 
-Use existing website components and appropriate icons to present these principles.
+Use the site's reusable components and appropriate icons to present these principles.
 
 
 
@@ -82,9 +82,7 @@ The architecture adopts a hybrid service-driven and audience-driven navigation m
 - Audience-specific pathways.
 - Consultation and enquiry conversion points.
 
-This is an incremental update to the existing website.
-
-The current brand identity, design system, typography, colour palette and component styling must remain unchanged.
+Follow the approved brand identity, design system, typography, colour palette and component styling in DESIGN-SYSTEM.md.
 
 ---
 
@@ -296,7 +294,7 @@ Visitors must be able to return to All Services at any time.
 
 ### 4.4. Section 3 — Service Categories
 
-Display the following four service categories using the existing website's service card or content section components.
+Display the following four service categories using the site's service card or content section components.
 
 #### Category 1: Therapy & Intervention
 
@@ -431,7 +429,7 @@ Find Support for My Child.
 
 **Destination:**
 
-Existing Parents landing page.
+Parents and Families page (`/who-we-work-with/families`).
 
 ### 5.2. Schools & Educational Institutions
 
@@ -458,7 +456,7 @@ Explore School Solutions.
 
 **Destination:**
 
-Existing Schools landing page.
+Schools page (`/who-we-work-with/schools`).
 
 ### 5.3. Hospitals & Medical Professionals
 
@@ -483,7 +481,7 @@ Explore Professional Referrals.
 
 **Destination:**
 
-Existing Hospitals & Medical Professionals referral page.
+Hospitals and Healthcare page (`/who-we-work-with/hospitals`).
 
 ---
 
@@ -543,7 +541,7 @@ Schedule a Consultation.
 
 Contact Us.
 
-Connect both CTAs to the existing approved enquiry mechanisms.
+Connect both CTAs to the approved enquiry mechanisms on the Contact page.
 
 ---
 
@@ -668,7 +666,7 @@ Request a School Needs Analysis.
 
 ## 9. Service Navigation and Routing
 
-The following routes are recommended, subject to compatibility with the existing website architecture.
+The following routes are the approved service routes.
 
 | Page | Recommended route |
 |---|---|
@@ -680,7 +678,7 @@ The following routes are recommended, subject to compatibility with the existing
 
 ### 9.1. Individual Service Navigation
 
-Individual service offerings within the mega menu shall link directly to their corresponding service sections or existing dedicated service pages.
+Individual service offerings within the mega menu shall link directly to their corresponding sections on the category pages.
 
 #### Therapy & Intervention
 
@@ -704,9 +702,7 @@ Individual service offerings within the mega menu shall link directly to their c
 - In-House SEN Unit Setup: `/services/inclusion-consulting-iep#sen-unit-setup`
 - Teacher Training & Staff Capacity Development: `/services/inclusion-consulting-iep#teacher-training`
 
-Preserve existing equivalent routes and individual service pages where available.
-
-Do not create duplicate service pages unnecessarily.
+Do not create separate pages for individual offerings; they are sections on their category page.
 
 ---
 
@@ -728,7 +724,7 @@ The Services mega menu shall:
 
 ### 10.2. Mobile and Tablet
 
-The Services navigation shall adapt to the existing mobile navigation structure.
+The Services navigation shall be part of the site's mobile navigation.
 
 Display the four service categories as expandable accordion sections.
 
@@ -774,19 +770,15 @@ Reuse this information across:
 - Audience-specific landing pages.
 - Related service recommendations.
 
-Reuse the existing content management or service data structure where available.
+Store this in a single service data file (for example `src/data/services.ts`).
 
 ---
 
 ## 12. Implementation Constraints
 
-- Do not redesign the existing website.
-- Do not modify the current brand identity or design system.
-- Do not modify existing design system documentation.
-- Reuse existing components and established design patterns.
-- Preserve existing functionality outside the approved scope.
-- Preserve existing programme pages and navigation.
-- Preserve existing audience-specific user journeys.
+- Follow the approved brand identity and design system in DESIGN-SYSTEM.md.
+- Reuse shared components and established design patterns.
+- Keep programme pages and audience-specific pages linked from the navigation.
 - Maintain accessibility and responsive behaviour.
 - Do not introduce unnecessary dependencies.
 - Do not invent clinical procedures, diagnostic authority, assessment instruments or guaranteed outcomes.
@@ -814,9 +806,9 @@ The Services architecture update is complete when:
 - Consultation and enquiry CTAs function correctly.
 - The Assessment service wording remains unchanged.
 - Desktop and mobile navigation function correctly.
-- Existing programme pages and audience journeys remain accessible.
+- Programme pages and audience pages remain accessible.
 - No broken internal links are introduced.
-- The current brand identity and design system remain unchanged.
+- The brand identity and design system are applied consistently.
 - Available build, lint and relevant test commands pass.
 
 ## Who We Work With
@@ -847,4 +839,4 @@ Privacy information and consent practices; legal/privacy content requires approp
 Logo and short description; navigation; service links; contact details; supplied social links only; Privacy Policy; copyright notice.
 
 ## Suggested URL structure
-/, /about, /services, /services/behavioural-assessment-and-therapy, /services/communication-and-language-therapy, /services/assessment, /services/parent-management-training, /services/special-educational-needs, /services/teacher-training, /services/consultation, /services/school-consultancy-sen-facility-setup, /who-we-work-with, /who-we-work-with/families, /who-we-work-with/schools, /who-we-work-with/hospitals, /programmes, /programmes/parents-playbook, /programmes/quarterly-outreach, /resources, /contact, /faqs, /privacy-policy.
+/, /about, /services, /services/therapy-intervention, /services/pmt-workshops, /services/assessment, /services/inclusion-consulting-iep, /who-we-work-with, /who-we-work-with/families, /who-we-work-with/schools, /who-we-work-with/hospitals, /programmes, /programmes/parents-playbook, /programmes/quarterly-outreach, /resources, /contact, /faqs, /privacy-policy.

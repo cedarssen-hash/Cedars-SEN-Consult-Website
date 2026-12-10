@@ -1,7 +1,7 @@
 # Design System — Cedars Special Needs Consult
 
 ## Brand reference
-The supplied Cedars logo is the primary visual reference. It features a deep-green circular emblem and green wordmark on white. Add the original logo asset under `public/images/logo/` when it is available to the repository. Until then, use a clearly marked placeholder; do not recreate it as a final asset.
+The supplied Cedars logo is the primary visual reference. It features a deep-green circular emblem and green wordmark on white. The original logo asset is stored at `public/images/logo/Cedars Special Needs Consult logo.jpeg`. Use this file; do not recreate it.
 
 ## Colour direction
 - Primary: deep forest green sampled from the supplied logo.

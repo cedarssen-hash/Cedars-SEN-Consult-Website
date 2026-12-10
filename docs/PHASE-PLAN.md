@@ -19,8 +19,8 @@ Acceptance: approved sections present; responsive; CTAs/navigation work; images 
 **STOP and request approval for Phase 3.**
 
 ## Phase 3 — Services
-Implement overview and eight individual service pages: behavioural assessment/therapy; communication/language therapy; assessment; PMT; SEN support; teacher training; consultation; school consultancy/SEN facility setup.
-Acceptance: all pages exist; approved content; links, related services, CTAs, metadata, responsive layouts work; no unsupported clinical claims.
+Implement the Services architecture in SITEMAP.md: Services mega menu (desktop) and accordion (mobile); Services overview page with category selector; and four category pages — Therapy & Intervention, PMT & Workshops, Assessment, Inclusion Consulting & IEP Development — with section anchors for each individual offering.
+Acceptance: mega menu and all four category pages exist; approved content; offering anchors, related services, CTAs, metadata, responsive layouts work; Assessment wording unchanged; no unsupported clinical claims.
 **STOP and request approval for Phase 4.**
 
 ## Phase 4 — About, audiences, programmes
@@ -29,8 +29,8 @@ Acceptance: pages navigable; audience CTAs work; Parent's Playbook and Quarterly
 **STOP and request approval for Phase 5.**
 
 ## Phase 5 — Contact and integrations
-Implement contact page, general/institutional forms, secure email, WhatsApp, and verified map if approved.
-Acceptance: correct WhatsApp number; client/server validation; email delivery tested; loading/success/error states; spam protection; minimal data collection; address verified before map/publication.
+Implement contact page, general/institutional forms, secure email, WhatsApp, and map if approved once the exact building location is confirmed.
+Acceptance: correct WhatsApp number; client/server validation; email delivery tested; loading/success/error states; spam protection; minimal data collection; exact location confirmed before map embedding.
 **STOP and request approval for Phase 6.**
 
 ## Phase 6 — Resources, SEO, content completion

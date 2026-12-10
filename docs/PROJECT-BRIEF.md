@@ -9,21 +9,29 @@ This is a public information and enquiry website. It is separate from the profes
 Cedars Special Needs Consult supports children and persons with developmental differences, learning disabilities, and behavioural challenges. Cedars works with families, children's hospitals, and K–12 schools.
 
 ## Services
-1. Behavioural assessment and behavioural therapy.
-2. Communication and language therapy.
-3. Assessment services.
-4. Parent Management Training (PMT).
-5. Special Educational Needs (SEN) support, including remedial education, bridge courses, individualised educational support, IEPs, goals, and milestones.
-6. Teacher training.
-7. Consultation.
-8. School consultancy and SEN facility setup.
+Services are organised into four categories. [SITEMAP.md](./SITEMAP.md) is the source of truth for service names, descriptions, routes and wording.
+
+1. **Therapy & Intervention**
+   - Applied Behaviour Analysis (ABA).
+   - Language & Communication Therapy.
+   - Targeted Educational Interventions.
+2. **PMT & Workshops**
+   - Parent Management Training (PMT).
+   - Parent and Caregiver Workshops.
+3. **Assessment**
+   - Autism, ADHD, Dyslexia and other learning difficulty assessment.
+4. **Inclusion Consulting & IEP Development**
+   - School Retainers (Outsourced SEN Department).
+   - Individualised Education Plan (IEP) Development.
+   - In-House SEN Unit Setup.
+   - Teacher Training & Staff Capacity Development.
 
 Do not invent clinical instruments, treatment protocols, diagnostic scope, practitioner credentials, or guaranteed outcomes. Request confirmation where details are missing.
 
 ## Audiences
-- Parents and families: service explanations, how to begin, assessment/support options, contact routes.
-- K–12 schools: SEN support, teacher training, behavioural support, consultancy, facility setup, individualised educational support.
-- Children's hospitals and healthcare institutions: behavioural assessment, therapy, parent management training, professional consultation, and potential collaboration. Do not claim existing partnerships unless verified.
+- Parents and families: Therapy & Intervention, Assessment, PMT & Workshops, and IEP Development where appropriate; how to begin and contact routes.
+- K–12 schools: Inclusion Consulting & IEP Development (school retainers, IEPs, in-house SEN unit setup, teacher training), plus Assessment and Therapy & Intervention.
+- Children's hospitals and healthcare institutions: Assessment, Therapy & Intervention, PMT & Workshops, and professional referral pathways. Do not claim existing partnerships unless verified.
 
 ## Programmes
 ### The Parent's Playbook
@@ -36,14 +44,14 @@ Quarterly awareness and community outreach initiative offering information and f
 - Email: Cedars.sen@gmail.com
 - Phone: +234 813 561 8486
 - WhatsApp: https://wa.me/2348135618486
-- Address as supplied: Suite 3, Legislative Arcade, Irewoladed, New Yidi Road, Ilorin, Kwara State, Nigeria.
+- Address: Suite 3, Legislative Arcade, Irewolede, New Yidi Road, Ilorin, Kwara State, Nigeria.
 
-**Address verification required:** Confirm spelling of “Irewoladed” and “New Yidi Road” and the exact location before publication/map embedding. Do not silently correct or invent coordinates.
+**Address status:** Spelling confirmed by Cedars as “Irewolede”, New Yidi Road; Irewolede is a known area along New Yidi Road, Ilorin. Confirm the exact building location before map embedding. Do not invent coordinates.
 
-## Draft mission and vision — not approved
-Proposed mission: “To provide professional, compassionate and individualised developmental support that empowers children, families and institutions.”
-Proposed vision: “To create inclusive environments where every child has the opportunity to learn, develop and reach their full potential.”
-These are suggestions only. Obtain approval before publishing as official statements.
+## Mission and vision
+**Mission (approved, as in SITEMAP.md):** “To eliminate barriers to learning for children and individuals with special educational needs through personalised therapy, targeted educational interventions and compassionate advocacy.”
+
+**Vision (draft — not approved):** “To create inclusive environments where every child has the opportunity to learn, develop and reach their full potential.” Obtain approval before publishing as an official statement.
 
 ## Website outcomes
 - Explain Cedars' services clearly.

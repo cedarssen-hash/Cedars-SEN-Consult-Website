@@ -3,12 +3,13 @@
 ## Content and brand
 - [ ] Correct Cedars logo.
 - [ ] Forest-green palette sampled/proposed and approved; no blue primary brand styling.
-- [ ] Accurate organisation profile and all eight service areas.
+- [ ] Accurate organisation profile and all four service categories with their individual offerings (per SITEMAP.md).
 - [ ] Schools and healthcare institutions clearly addressed.
 - [ ] Programme information contains no invented dates/speakers.
-- [ ] Mission/vision approved before presented as official.
+- [ ] Mission matches SITEMAP.md; vision approved before presented as official.
 - [ ] No invented credentials, testimonials, partnerships, statistics, awards, or outcomes.
-- [ ] Address spelling and exact location confirmed.
+- [x] Address spelling confirmed (Irewolede, New Yidi Road).
+- [ ] Exact building location confirmed before map embedding.
 
 ## Design/accessibility
 - [ ] Responsive desktop/tablet/mobile.
