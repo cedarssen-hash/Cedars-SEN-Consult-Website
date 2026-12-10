@@ -3,6 +3,7 @@
 ## Content and brand
 - [ ] Correct Cedars logo.
 - [ ] Forest-green palette sampled/proposed and approved; no blue primary brand styling.
+- [ ] Charcoal text and amber `#FFBF00` accents used as set out in DESIGN-SYSTEM.md; no amber `#FFBF00` text on white or light backgrounds; all text pairings meet WCAG AA contrast.
 - [ ] Accurate organisation profile and all four service categories with their individual offerings (per SITEMAP.md).
 - [ ] Schools and healthcare institutions clearly addressed.
 - [ ] Programme information contains no invented dates/speakers.

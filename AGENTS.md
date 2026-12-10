@@ -17,7 +17,7 @@ This repository contains the public-facing website for Cedars Special Needs Cons
 
 ## Brand and design
 - Use the supplied Cedars logo as the primary brand reference.
-- Primary brand direction: deep forest green sampled from the logo; supporting muted sage and light green; white/warm-neutral backgrounds; deep charcoal text.
+- Primary brand direction: deep forest green sampled from the logo; supporting muted sage and light green; white/warm-neutral backgrounds; deep charcoal text (`#1F2328`) with amber (`#FFBF00`) accents placed as set out in `docs/DESIGN-SYSTEM.md` (amber text only on dark backgrounds; amber deep `#8A5A00` for amber-toned text on light backgrounds).
 - Do not use blue as the primary brand colour.
 - Use professional, accessible typography (Poppins for headings and Inter for body text are suggested).
 - Prioritise respectful, authentic imagery of Black/African children, parents, caregivers, teachers, and professionals.
