@@ -36,7 +36,7 @@ Categories: Child Development; Behaviour and Parenting; Autism and Neurodevelopm
 Email: Cedars.sen@gmail.com
 Phone: +234 813 561 8486
 WhatsApp: https://wa.me/2348135618486
-Address: Suite 3, Legislative Arcade, Irewolede, New Yidi Road, Ilorin, Kwara State, Nigeria. Spelling confirmed; confirm precise building location before map embedding.
+Address: Suite 3, Legislative Arcade, Irewolede, New Yidi Road, Ilorin, Kwara State, Nigeria. Address fully confirmed by Cedars, including the building.
 
 ## Content approvals needed
-Official vision and values; exact map location; social links; verified team details and photos; approved service descriptions and scope; booking method; programme details; testimonials and permissions; image licences; privacy and safeguarding wording.
+Official vision and values; social links; verified team details and photos; approved service descriptions and scope; booking method; programme details; testimonials and permissions; image licences; privacy and safeguarding wording.

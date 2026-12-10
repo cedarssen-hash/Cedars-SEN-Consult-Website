@@ -10,7 +10,7 @@
 - [ ] Mission matches SITEMAP.md; vision approved before presented as official.
 - [ ] No invented credentials, testimonials, partnerships, statistics, awards, or outcomes.
 - [x] Address spelling confirmed (Irewolede, New Yidi Road).
-- [ ] Exact building location confirmed before map embedding.
+- [x] Exact building confirmed (Suite 3, Legislative Arcade).
 
 ## Design/accessibility
 - [ ] Responsive desktop/tablet/mobile.

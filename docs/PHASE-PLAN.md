@@ -29,8 +29,8 @@ Acceptance: pages navigable; audience CTAs work; Parent's Playbook and Quarterly
 **STOP and request approval for Phase 5.**
 
 ## Phase 5 — Contact and integrations
-Implement contact page, general/institutional forms, secure email, WhatsApp, and map if approved once the exact building location is confirmed.
-Acceptance: correct WhatsApp number; client/server validation; email delivery tested; loading/success/error states; spam protection; minimal data collection; exact location confirmed before map embedding.
+Implement contact page, general/institutional forms, secure email, WhatsApp, and map if approved (address confirmed: Suite 3, Legislative Arcade).
+Acceptance: correct WhatsApp number; client/server validation; email delivery tested; loading/success/error states; spam protection; minimal data collection; map pin matches the confirmed address.
 **STOP and request approval for Phase 6.**
 
 ## Phase 6 — Resources, SEO, content completion

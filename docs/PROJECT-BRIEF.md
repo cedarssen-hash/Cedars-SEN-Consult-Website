@@ -46,7 +46,7 @@ Quarterly awareness and community outreach initiative offering information and f
 - WhatsApp: https://wa.me/2348135618486
 - Address: Suite 3, Legislative Arcade, Irewolede, New Yidi Road, Ilorin, Kwara State, Nigeria.
 
-**Address status:** Spelling confirmed by Cedars as “Irewolede”, New Yidi Road; Irewolede is a known area along New Yidi Road, Ilorin. Confirm the exact building location before map embedding. Do not invent coordinates.
+**Address status:** Spelling confirmed by Cedars as “Irewolede”, New Yidi Road; Irewolede is a known area along New Yidi Road, Ilorin. Exact building confirmed by Cedars as Suite 3, Legislative Arcade. Place any map pin from the confirmed address; do not invent coordinates.
 
 ## Mission and vision
 **Mission (approved, as in SITEMAP.md):** “To eliminate barriers to learning for children and individuals with special educational needs through personalised therapy, targeted educational interventions and compassionate advocacy.”

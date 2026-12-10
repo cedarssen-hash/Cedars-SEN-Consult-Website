@@ -20,6 +20,6 @@ Next.js, TypeScript, Tailwind CSS, accessible reusable components, secure server
 - Email: Cedars.sen@gmail.com
 - Phone: +234 813 561 8486
 - WhatsApp: https://wa.me/2348135618486
-- Address: Suite 3, Legislative Arcade, Irewolede, New Yidi Road, Ilorin, Kwara State, Nigeria. Area spelling confirmed as “Irewolede” (New Yidi Road, Ilorin). Confirm the exact building location before embedding a map.
+- Address: Suite 3, Legislative Arcade, Irewolede, New Yidi Road, Ilorin, Kwara State, Nigeria. Address fully confirmed by Cedars, including the building (Suite 3, Legislative Arcade).
 
 Do not publish placeholders as facts. Do not invent credentials, partnerships, testimonials, statistics, clinical tools, or programme dates.
