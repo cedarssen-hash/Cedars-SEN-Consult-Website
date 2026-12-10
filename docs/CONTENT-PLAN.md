@@ -12,7 +12,7 @@ Primary CTA: Book a Consultation. Secondary CTA: Explore Our Services.
 Create content for the four service categories and their individual offerings as defined in SITEMAP.md (Therapy & Intervention; PMT & Workshops; Assessment; Inclusion Consulting & IEP Development). Each category page explains what each service is, who it may support, what it may involve, Cedars' confirmed approach, related services, and how to enquire. Keep the Assessment wording exactly: “Autism, ADHD, Dyslexia and other learning difficulty assessment.”
 
 ## About
-Include organisation profile, approach, values, mission, vision, and team information only when approved/verified. The mission in SITEMAP.md is approved; the vision is still a draft and must not be published as official until approved.
+Include organisation profile, approach, values, mission, vision, and team information only when approved/verified. The mission in SITEMAP.md and the vision in PROJECT-BRIEF.md are both approved; use them word for word.
 
 ## Audience content
 Families: explain support, how to enquire, and what information is useful for an initial conversation. Do not request confidential medical records via the public form.
@@ -39,4 +39,4 @@ WhatsApp: https://wa.me/2348135618486
 Address: Suite 3, Legislative Arcade, Irewolede, New Yidi Road, Ilorin, Kwara State, Nigeria. Address fully confirmed by Cedars, including the building.
 
 ## Content approvals needed
-Official vision and values; social links; verified team details and photos; approved service descriptions and scope; booking method; programme details; testimonials and permissions; image licences; privacy and safeguarding wording.
+Official values; social links; verified team details and photos; approved service descriptions and scope; booking method; programme details; testimonials and permissions; image licences; privacy and safeguarding wording.

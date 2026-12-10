@@ -51,7 +51,7 @@ Quarterly awareness and community outreach initiative offering information and f
 ## Mission and vision
 **Mission (approved, as in SITEMAP.md):** “To eliminate barriers to learning for children and individuals with special educational needs through personalised therapy, targeted educational interventions and compassionate advocacy.”
 
-**Vision (draft — not approved):** “To create inclusive environments where every child has the opportunity to learn, develop and reach their full potential.” Obtain approval before publishing as an official statement.
+**Vision (approved):** “To create inclusive environments where every child has the opportunity to learn, develop and reach their full potential.”
 
 ## Website outcomes
 - Explain Cedars' services clearly.

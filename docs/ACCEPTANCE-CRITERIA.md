@@ -7,7 +7,8 @@
 - [ ] Accurate organisation profile and all four service categories with their individual offerings (per SITEMAP.md).
 - [ ] Schools and healthcare institutions clearly addressed.
 - [ ] Programme information contains no invented dates/speakers.
-- [ ] Mission matches SITEMAP.md; vision approved before presented as official.
+- [ ] Mission matches SITEMAP.md; vision matches the approved wording in PROJECT-BRIEF.md.
+- [x] Vision approved by Cedars.
 - [ ] No invented credentials, testimonials, partnerships, statistics, awards, or outcomes.
 - [x] Address spelling confirmed (Irewolede, New Yidi Road).
 - [x] Exact building confirmed (Suite 3, Legislative Arcade).
