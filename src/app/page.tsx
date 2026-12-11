@@ -306,6 +306,7 @@ export default function HomePage() {
               <ButtonLink href={whatsappUrl} className="button-link--highlight" target="_blank" rel="noreferrer">
                 Chat on WhatsApp
               </ButtonLink>
+              <ButtonLink href="/contact" variant="secondary">More ways to contact us</ButtonLink>
               <a className="contact-phone" href="tel:+2348135618486">+234 813 561 8486</a>
               <a className="contact-email" href="mailto:Cedars.sen@gmail.com">Cedars.sen@gmail.com</a>
             </div>
