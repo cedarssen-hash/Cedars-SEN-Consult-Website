@@ -7,7 +7,7 @@ const navigation = [
   { label: "Who We Work With", href: "/who-we-work-with" },
   { label: "Programmes", href: "/programmes" },
   { label: "Resources", href: "/resources" },
-  { label: "Contact Us", href: "/#contact" },
+  { label: "Contact Us", href: "/contact" },
 ];
 
 const whatsappUrl =
@@ -49,7 +49,7 @@ export function Header() {
           <NavigationLinks />
         </nav>
         <div className="header-actions">
-          <ButtonLink href="/#contact" className="header-booking">Book a consultation</ButtonLink>
+          <ButtonLink href="/contact" className="header-booking">Book a consultation</ButtonLink>
           <Link className="header-whatsapp" href={whatsappUrl} target="_blank" rel="noreferrer">
             Chat on WhatsApp
           </Link>
