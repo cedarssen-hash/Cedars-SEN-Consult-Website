@@ -107,7 +107,7 @@ export function ServicesExplorer() {
         <div className={styles.sectionIntro}>
           <p className="eyebrow">Audience pathways</p>
           <h2 id="audience-pathways-title">Find the right support for you.</h2>
-          <p>Whether you are seeking support for your child, strengthening your school's inclusive education practices or exploring professional referral opportunities, Cedars provides services tailored to your needs.</p>
+          <p>Whether you are seeking support for your child, strengthening your school&apos;s inclusive education practices or exploring professional referral opportunities, Cedars provides services tailored to your needs.</p>
         </div>
         <div className={styles.pathwayGrid}>
           {audiencePathways.map((pathway) => (
