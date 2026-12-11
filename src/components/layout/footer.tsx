@@ -13,10 +13,11 @@ export function Footer() {
           <div>
             <h2 className="footer-heading">Explore</h2>
             <ul className="footer-links">
-              <li><Link href="/#about">About Us</Link></li>
+              <li><Link href="/about">About Us</Link></li>
               <li><Link href="/#services">Services</Link></li>
-              <li><Link href="/#audiences">Who We Work With</Link></li>
-              <li><Link href="/#programmes">Programmes</Link></li>
+              <li><Link href="/who-we-work-with">Who We Work With</Link></li>
+              <li><Link href="/programmes">Programmes</Link></li>
+              <li><Link href="/faqs">FAQs</Link></li>
               <li><Link href="/#contact">Contact Us</Link></li>
             </ul>
           </div>
