@@ -6,7 +6,7 @@ Official public website project for Cedars Special Needs Consult, a child-develo
 This repository is dedicated to the public website. It is separate from the professional Neurodevelopmental Practice and Care Management Platform.
 
 ## Current status
-**Phase 1 — foundation and design system.** The GitHub branch `codex/phase-1-foundation` contains the initial Next.js app shell, responsive shared navigation, footer, and design tokens. Local runtime and build checks have not yet been run. Review the foundation before approving Phase 2.
+**Phase 2 — homepage.** The branch `codex/phase-2-homepage-2026-12-11` contains the approved homepage sections and responsive layout, built on the Phase 1 foundation. Runtime, build and browser checks have not yet been run. Review this phase before approving Phase 3.
 
 ## Start here
 1. Read [AGENTS.md](./AGENTS.md).

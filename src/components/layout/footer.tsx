@@ -13,11 +13,11 @@ export function Footer() {
           <div>
             <h2 className="footer-heading">Explore</h2>
             <ul className="footer-links">
-              <li><Link href="/about">About Us</Link></li>
-              <li><Link href="/services">Services</Link></li>
-              <li><Link href="/who-we-work-with">Who We Work With</Link></li>
-              <li><Link href="/programmes">Programmes</Link></li>
-              <li><Link href="/contact">Contact Us</Link></li>
+              <li><Link href="/#about">About Us</Link></li>
+              <li><Link href="/#services">Services</Link></li>
+              <li><Link href="/#audiences">Who We Work With</Link></li>
+              <li><Link href="/#programmes">Programmes</Link></li>
+              <li><Link href="/#contact">Contact Us</Link></li>
             </ul>
           </div>
           <div>
@@ -25,7 +25,7 @@ export function Footer() {
             <ul className="footer-links">
               <li><a href="tel:+2348135618486">+234 813 561 8486</a></li>
               <li><a href="mailto:Cedars.sen@gmail.com">Cedars.sen@gmail.com</a></li>
-              <li>Ilorin, Kwara State, Nigeria</li>
+              <li>Suite 3, Legislative Arcade, Irewolede, New Yidi Road, Ilorin, Kwara State</li>
             </ul>
           </div>
         </div>
