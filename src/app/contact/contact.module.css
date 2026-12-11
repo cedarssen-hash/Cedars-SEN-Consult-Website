@@ -78,3 +78,24 @@
   .locationCard { align-items: flex-start; flex-direction: column; }
   .cardActions { align-items: flex-start; flex-direction: column; }
 }
+
+.formSection { padding-block: clamp(3.25rem, 6vw, 5rem); background: var(--white); }
+.formsGrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 1.2rem; }
+.formPanel {
+  min-width: 0;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid var(--border);
+  border-radius: .9rem;
+  background: var(--warm-white);
+  box-shadow: var(--shadow-soft);
+}
+.formPanel h2 {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(1.6rem, 2.5vw, 2.15rem);
+  line-height: 1.2;
+}
+.formPanel > p:not(.kicker) { color: var(--charcoal-muted); font-size: .92rem; }
+@media (max-width: 850px) {
+  .formsGrid { grid-template-columns: 1fr; }
+}
