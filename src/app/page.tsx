@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ButtonLink } from "@/components/ui/button-link";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
+import { serviceCategories } from "@/data/services";
 
 export const metadata: Metadata = {
   title: "Home",
@@ -12,33 +13,6 @@ export const metadata: Metadata = {
 
 const whatsappUrl =
   "https://wa.me/2348135618486?text=Hello%20Cedars%20Special%20Needs%20Consult%2C%20I%20would%20like%20to%20make%20an%20enquiry.";
-
-const serviceCategories = [
-  {
-    number: "01",
-    title: "Therapy & Intervention",
-    description:
-      "Personalised therapeutic and educational support for communication, behaviour, learning and development.",
-  },
-  {
-    number: "02",
-    title: "PMT & Workshops",
-    description:
-      "Practical knowledge and strategies to help parents and caregivers support development at home.",
-  },
-  {
-    number: "03",
-    title: "Assessment",
-    description:
-      "Autism, ADHD, Dyslexia and other learning difficulty assessment.",
-  },
-  {
-    number: "04",
-    title: "Inclusion Consulting & IEP Development",
-    description:
-      "Professional SEN consultancy and educational support for inclusive learning environments.",
-  },
-];
 
 const audiences = [
   {
@@ -164,8 +138,8 @@ export default function HomePage() {
                 <span className="home-card-number">{service.number}</span>
                 <h3>{service.title}</h3>
                 <p>{service.description}</p>
-                <Link className="card-link" href="#contact">
-                  Ask about this service <span aria-hidden="true">→</span>
+                <Link className="card-link" href={service.route}>
+                  Explore this service <span aria-hidden="true">→</span>
                 </Link>
               </article>
             ))}
@@ -173,6 +147,7 @@ export default function HomePage() {
           <p className="section-footnote">
             Specific service availability and next steps can be discussed with Cedars.
           </p>
+          <p><Link className="text-link" href="/services">View all services <span aria-hidden="true">→</span></Link></p>
         </Container>
       </section>
 

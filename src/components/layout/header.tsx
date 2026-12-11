@@ -1,10 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ButtonLink } from "@/components/ui/button-link";
+import { ServicesMenu } from "@/components/services/services-menu";
 
 const navigation = [
   { label: "About Us", href: "/#about" },
-  { label: "Services", href: "/#services" },
   { label: "Who We Work With", href: "/#audiences" },
   { label: "Programmes", href: "/#programmes" },
   { label: "Resources", href: "/resources" },
@@ -18,7 +18,9 @@ function NavigationLinks({ mobile = false }: { mobile?: boolean }) {
   return (
     <>
       <Link href="/" className="nav-home">Home</Link>
-      {navigation.map((item) => (
+      <Link href="/#about">About Us</Link>
+      <ServicesMenu mode={mobile ? "mobile" : "desktop"} />
+      {navigation.slice(1).map((item) => (
         <Link href={item.href} key={item.href}>{item.label}</Link>
       ))}
       {mobile && (
