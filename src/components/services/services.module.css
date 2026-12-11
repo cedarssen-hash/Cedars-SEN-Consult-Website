@@ -1,0 +1,326 @@
+.hero {
+  padding-block: clamp(3.5rem, 7vw, 6rem);
+  color: var(--white);
+  background: radial-gradient(ellipse at 80% 45%, #1e6036 0, var(--forest) 48%, var(--forest-deep) 100%);
+}
+.hero h1 {
+  max-width: 17ch;
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(2.5rem, 5.5vw, 4.3rem);
+  font-weight: 700;
+  letter-spacing: -.04em;
+  line-height: 1.08;
+}
+.heroDescription {
+  max-width: 48rem;
+  margin: 1.2rem 0 1.6rem;
+  color: #eef3ef;
+  font-size: clamp(1rem, 1.5vw, 1.15rem);
+}
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+.heroLink {
+  color: var(--white);
+  font-weight: 700;
+  text-underline-offset: .2rem;
+}
+.pageSection,
+.relatedSection {
+  padding-block: clamp(3.5rem, 6vw, 5.5rem);
+}
+.pageSection {
+  background: var(--warm-white);
+}
+.offeringGrid,
+.relatedGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.offeringCard,
+.relatedCard {
+  min-width: 0;
+  padding: clamp(1.25rem, 2.6vw, 1.7rem);
+  border: 1px solid var(--border);
+  border-radius: .9rem;
+  background: var(--white);
+  box-shadow: var(--shadow-soft);
+  scroll-margin-top: 1.5rem;
+}
+.offeringMark {
+  display: block;
+  width: 2.3rem;
+  height: .22rem;
+  margin-bottom: .9rem;
+  background: var(--amber);
+}
+.offeringCard h3,
+.relatedCard h3,
+.serviceCard h3,
+.pathwayCard h3 {
+  margin: 0 0 .6rem;
+  color: var(--forest-deep);
+  font-family: var(--font-heading);
+  font-size: 1.22rem;
+  line-height: 1.3;
+}
+.offeringCard p,
+.relatedCard p,
+.serviceDescription,
+.pathwayCard p {
+  margin: 0;
+  color: var(--charcoal-muted);
+  font-size: .94rem;
+}
+.detailSection {
+  margin-top: clamp(3rem, 5vw, 4.5rem);
+}
+.detailGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .85rem;
+}
+.detailCard {
+  padding: 1.2rem;
+  border-left: 3px solid var(--sage);
+  border-radius: 0 .75rem .75rem 0;
+  background: var(--sage-light);
+}
+.detailCard h3 {
+  margin: 0 0 .4rem;
+  color: var(--forest-deep);
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  line-height: 1.35;
+}
+.detailCard p {
+  margin: 0;
+  color: var(--charcoal-muted);
+  font-size: .9rem;
+}
+.relatedSection {
+  background: var(--white);
+}
+.serviceNumber {
+  margin: 0 0 .5rem;
+  color: var(--amber-deep);
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .06em;
+}
+.serviceCta,
+.pathwayCta {
+  display: inline-block;
+  margin-top: 1rem;
+  color: var(--forest);
+  font-size: .9rem;
+  font-weight: 800;
+  text-underline-offset: .2rem;
+}
+.finalCta {
+  padding-block: clamp(3rem, 5vw, 4rem);
+  color: var(--white);
+  background: var(--forest-deep);
+}
+.finalCta > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+.finalCta h2 {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  line-height: 1.2;
+}
+.finalCta p:not(.eyebrow) {
+  margin: .5rem 0 0;
+  color: #e1e9e2;
+}
+.filterPanel {
+  display: grid;
+  grid-template-columns: minmax(14rem, .7fr) 1.3fr;
+  align-items: center;
+  gap: .25rem 1rem;
+  margin-bottom: 1.5rem;
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--border);
+  border-radius: .85rem;
+  background: var(--white);
+}
+.filterPanel label {
+  color: var(--forest-deep);
+  font-weight: 800;
+}
+.filterPanel select {
+  width: 100%;
+  min-height: 3rem;
+  padding: .6rem .8rem;
+  border: 1px solid #b7c5b8;
+  border-radius: .5rem;
+  color: var(--charcoal);
+  background: var(--white);
+  font: inherit;
+}
+.filterPanel select:focus-visible {
+  outline: 3px solid var(--amber);
+  outline-offset: 2px;
+}
+.filterPanel > p {
+  grid-column: 2;
+  margin: 0;
+  color: var(--charcoal-muted);
+  font-size: .82rem;
+}
+.serviceGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.serviceCard {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(1.25rem, 2.8vw, 1.8rem);
+  border: 1px solid var(--border);
+  border-radius: .9rem;
+  background: var(--white);
+  box-shadow: var(--shadow-soft);
+  scroll-margin-top: 1.5rem;
+}
+.serviceCard h3 {
+  margin-bottom: .7rem;
+}
+.serviceDescription {
+  margin-bottom: 1rem;
+}
+.serviceOfferings,
+.pathwayCard ul {
+  display: grid;
+  gap: .5rem;
+  margin: 0 0 1rem;
+  padding-left: 1.1rem;
+  color: var(--charcoal-muted);
+  font-size: .9rem;
+}
+.serviceOfferings li::marker,
+.pathwayCard li::marker {
+  color: var(--sage);
+}
+.serviceOfferings a,
+.pathwayCard li a {
+  color: var(--forest);
+  font-weight: 700;
+  text-underline-offset: .17rem;
+}
+.serviceCta {
+  margin-top: auto;
+}
+.pathways,
+.serviceFaq {
+  margin-top: clamp(3.5rem, 6vw, 5.5rem);
+}
+.sectionIntro {
+  max-width: 49rem;
+  margin-bottom: 1.5rem;
+}
+.sectionIntro h2 {
+  margin: 0;
+  color: var(--charcoal);
+  font-family: var(--font-heading);
+  font-size: clamp(1.8rem, 3.5vw, 2.65rem);
+  line-height: 1.2;
+}
+.sectionIntro > p:last-child {
+  margin: .7rem 0 0;
+  color: var(--charcoal-muted);
+}
+.pathwayGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+.pathwayCard {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  padding: 1.3rem;
+  border: 1px solid var(--border);
+  border-radius: .9rem;
+  background: var(--white);
+}
+.pathwayCard p {
+  margin-bottom: 1rem;
+}
+.pathwayCard ul {
+  margin-bottom: .3rem;
+}
+.pathwayCta {
+  margin-top: auto;
+  padding-top: 1rem;
+}
+.faqList {
+  border-top: 1px solid var(--border);
+}
+.faqItem {
+  border-bottom: 1px solid var(--border);
+}
+.faqItem summary {
+  position: relative;
+  padding: 1rem 2.5rem 1rem 0;
+  color: var(--charcoal);
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+.faqItem summary::-webkit-details-marker {
+  display: none;
+}
+.faqItem summary::after {
+  position: absolute;
+  top: .95rem;
+  right: .25rem;
+  color: var(--forest);
+  content: "+";
+  font-size: 1.35rem;
+  line-height: 1;
+}
+.faqItem[open] summary::after {
+  content: "−";
+}
+.faqItem p {
+  max-width: 45rem;
+  margin: -.1rem 0 1rem;
+  color: var(--charcoal-muted);
+  font-size: .94rem;
+}
+@media (max-width: 850px) {
+  .pathwayGrid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 650px) {
+  .offeringGrid,
+  .relatedGrid,
+  .detailGrid,
+  .serviceGrid {
+    grid-template-columns: 1fr;
+  }
+  .filterPanel {
+    grid-template-columns: 1fr;
+  }
+  .filterPanel > p {
+    grid-column: 1;
+  }
+  .finalCta > div {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
