@@ -4,9 +4,8 @@ import { ButtonLink } from "@/components/ui/button-link";
 import { ServicesMenu } from "@/components/services/services-menu";
 
 const navigation = [
-  { label: "About Us", href: "/#about" },
-  { label: "Who We Work With", href: "/#audiences" },
-  { label: "Programmes", href: "/#programmes" },
+  { label: "Who We Work With", href: "/who-we-work-with" },
+  { label: "Programmes", href: "/programmes" },
   { label: "Resources", href: "/resources" },
   { label: "Contact Us", href: "/#contact" },
 ];
@@ -18,9 +17,9 @@ function NavigationLinks({ mobile = false }: { mobile?: boolean }) {
   return (
     <>
       <Link href="/" className="nav-home">Home</Link>
-      <Link href="/#about">About Us</Link>
+      <Link href="/about">About Us</Link>
       <ServicesMenu mode={mobile ? "mobile" : "desktop"} />
-      {navigation.slice(1).map((item) => (
+      {navigation.map((item) => (
         <Link href={item.href} key={item.href}>{item.label}</Link>
       ))}
       {mobile && (
