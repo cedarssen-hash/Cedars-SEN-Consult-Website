@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ButtonLink } from "@/components/ui/button-link";
 import { Container } from "@/components/ui/container";
+import { ContactForm } from "@/components/contact/contact-form";
 import { createWhatsAppHref } from "@/data/services";
 import styles from "./contact.module.css";
 
@@ -54,6 +55,25 @@ export default function ContactPage() {
                 <a href="mailto:Cedars.sen@gmail.com?subject=Institutional%20enquiry">Email Cedars</a>
               </div>
             </article>
+          </div>
+        </Container>
+      </section>
+
+      <section className={styles.formSection} aria-label="Contact enquiry forms">
+        <Container>
+          <div className={styles.formsGrid}>
+            <section className={styles.formPanel} aria-labelledby="general-form-title">
+              <p className={styles.kicker}>General enquiry</p>
+              <h2 id="general-form-title">Ask about support.</h2>
+              <p>Share a few details and Cedars will follow up. Please do not include sensitive child medical or developmental records.</p>
+              <ContactForm kind="general" />
+            </section>
+            <section className={styles.formPanel} aria-labelledby="institution-form-title">
+              <p className={styles.kicker}>Schools and institutions</p>
+              <h2 id="institution-form-title">Discuss institutional support.</h2>
+              <p>Ask about school services, staff training, inclusion consultancy or professional referrals.</p>
+              <ContactForm kind="institutional" />
+            </section>
           </div>
         </Container>
       </section>
