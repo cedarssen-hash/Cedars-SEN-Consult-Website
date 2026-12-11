@@ -20,18 +20,21 @@ const audiences = [
     title: "Parents & Families",
     description:
       "Learn about assessment, therapy, parent learning and support options for your family.",
+    href: "/who-we-work-with/families",
   },
   {
     number: "02",
     title: "K–12 Schools",
     description:
       "Explore school retainers, IEP development, SEN unit setup and teacher training.",
+    href: "/who-we-work-with/schools",
   },
   {
     number: "03",
     title: "Hospitals & Healthcare",
     description:
       "Find information about assessment, intervention and professional referral enquiries.",
+    href: "/who-we-work-with/hospitals",
   },
 ];
 
@@ -118,7 +121,7 @@ export default function HomePage() {
             Practical support grows through understanding, collaboration and
             attention to each learner&apos;s needs.
           </p>
-          <Link className="text-link" href="#about">
+          <Link className="text-link" href="/about">
             Learn about Cedars <span aria-hidden="true">→</span>
           </Link>
         </Container>
@@ -167,8 +170,8 @@ export default function HomePage() {
                 hospitals and healthcare professionals to share practical
                 information and support options.
               </p>
-              <ButtonLink href="#contact" variant="secondary">
-                Get in touch
+              <ButtonLink href="/about" variant="secondary">
+                Learn more about Cedars
               </ButtonLink>
             </div>
             <aside className="about-note">
@@ -193,8 +196,8 @@ export default function HomePage() {
                 <span className="audience-accent" aria-hidden="true">{audience.number}</span>
                 <h3>{audience.title}</h3>
                 <p>{audience.description}</p>
-                <Link className="card-link" href="#contact">
-                  Ask about support <span aria-hidden="true">→</span>
+                <Link className="card-link" href={audience.href}>
+                  Explore this pathway <span aria-hidden="true">→</span>
                 </Link>
               </article>
             ))}
@@ -237,8 +240,8 @@ export default function HomePage() {
                 A parent-focused webinar programme about child development,
                 behaviour, parenting and related topics.
               </p>
-              <Link className="card-link" href={whatsappUrl} target="_blank" rel="noreferrer">
-                Ask about the programme <span aria-hidden="true">→</span>
+              <Link className="card-link" href="/programmes/parents-playbook">
+                Learn about the programme <span aria-hidden="true">→</span>
               </Link>
             </article>
             <article className="programme-card programme-card--outreach">
@@ -248,11 +251,12 @@ export default function HomePage() {
                 An awareness and community outreach initiative offering
                 information and free consultation opportunities.
               </p>
-              <Link className="card-link" href={whatsappUrl} target="_blank" rel="noreferrer">
-                Ask about the programme <span aria-hidden="true">→</span>
+              <Link className="card-link" href="/programmes/quarterly-outreach">
+                Learn about the programme <span aria-hidden="true">→</span>
               </Link>
             </article>
           </div>
+          <p><Link className="text-link" href="/programmes">View all programmes <span aria-hidden="true">→</span></Link></p>
           <p className="programme-disclaimer">
             Dates, locations, eligibility and registration details will be shared after they are confirmed.
           </p>
@@ -272,6 +276,7 @@ export default function HomePage() {
               <ButtonLink href={whatsappUrl} target="_blank" rel="noreferrer">
                 Ask Cedars
               </ButtonLink>
+              <p><Link className="text-link" href="/faqs">View all FAQs <span aria-hidden="true">→</span></Link></p>
             </div>
             <div className="faq-list">
               {faqs.map((faq) => (
