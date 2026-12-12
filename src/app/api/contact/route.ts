@@ -74,6 +74,10 @@ export async function POST(request: Request) {
   const organisation = stringValue(body.organisation);
   const message = stringValue(body.message);
 
+  if (body.consent !== "true") {
+    return NextResponse.json({ error: "Please confirm how Cedars may use your enquiry before sending." }, { status: 400 });
+  }
+
   if (!kind || name.length < 2 || name.length > 120 || !validEmail(email) || phone.length > 40 || message.length < 10 || message.length > 2_000) {
     return NextResponse.json({ error: "Please complete the required fields with valid information." }, { status: 400 });
   }
