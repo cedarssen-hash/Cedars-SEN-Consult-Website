@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ButtonLink } from "@/components/ui/button-link";
@@ -9,7 +10,7 @@ import styles from "./content.module.css";
 type RouteInfo = {
   title: string;
   description: string;
-  kind: "about" | "audiences" | "audience" | "programmes" | "programme" | "faqs";
+  kind: "about" | "audiences" | "audience" | "programmes" | "programme" | "faqs" | "resources" | "privacy";
 };
 
 const routes: Record<string, RouteInfo> = {
@@ -52,6 +53,16 @@ const routes: Record<string, RouteInfo> = {
     title: "Quarterly Outreach",
     description: "An awareness and community outreach initiative offering information and free consultation opportunities.",
     kind: "programme",
+  },
+  resources: {
+    title: "Resources",
+    description: "Practical information for families, educators and professionals. New articles will be added after review.",
+    kind: "resources",
+  },
+  "privacy-policy": {
+    title: "Privacy Policy",
+    description: "A draft notice explaining how Cedars handles contact enquiries and links to external services.",
+    kind: "privacy",
   },
   faqs: {
     title: "Frequently Asked Questions",
@@ -126,7 +137,10 @@ const programmeItems = [
 ];
 
 export function generateStaticParams() {
-  return Object.keys(routes).map((route) => ({ slug: route.split("/") }));
+  return [
+    ...Object.keys(routes).map((route) => ({ slug: route.split("/") })),
+    ...resourceArticles.map((article) => ({ slug: ["resources", article.slug] })),
+  ];
 }
 
 export async function generateMetadata({
@@ -135,10 +149,42 @@ export async function generateMetadata({
   params: Promise<{ slug: string[] }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const route = routes[slug.join("/")];
-  return route
-    ? { title: route.title, description: route.description }
-    : { title: "Page not found" };
+  const path = slug.join("/");
+  const route = routes[path];
+  const article = path.startsWith("resources/")
+    ? resourceArticles.find((item) => `resources/${item.slug}` === path)
+    : undefined;
+
+  if (route) {
+    return {
+      title: route.title,
+      description: route.description,
+      alternates: { canonical: `/${path}` },
+      openGraph: {
+        title: route.title,
+        description: route.description,
+        url: `/${path}`,
+        type: "website",
+      },
+    };
+  }
+
+  if (article) {
+    return {
+      title: article.title,
+      description: article.description,
+      alternates: { canonical: `/resources/${article.slug}` },
+      openGraph: {
+        title: article.title,
+        description: article.description,
+        url: `/resources/${article.slug}`,
+        type: "article",
+        publishedTime: article.publishedAt,
+      },
+    };
+  }
+
+  return { title: "Page not found", robots: { index: false, follow: false } };
 }
 
 export default async function InformationPage({
@@ -149,23 +195,31 @@ export default async function InformationPage({
   const { slug } = await params;
   const path = slug.join("/");
   const route = routes[path];
-  if (!route) notFound();
+  const article = path.startsWith("resources/")
+    ? resourceArticles.find((item) => `resources/${item.slug}` === path)
+    : undefined;
+  const pageTitle = route?.title ?? article?.title;
+  const pageDescription = route?.description ?? article?.description;
+  if (!pageTitle || !pageDescription) notFound();
 
   return (
     <main id="main-content">
       <section className={styles.hero}>
         <Container>
           <p className="eyebrow eyebrow--on-dark">Cedars Special Needs Consult</p>
-          <h1>{route.title}</h1>
-          <p className={styles.heroDescription}>{route.description}</p>
+          <h1>{pageTitle}</h1>
+          <p className={styles.heroDescription}>{pageDescription}</p>
         </Container>
       </section>
-      {route.kind === "about" && <AboutContent />}
-      {route.kind === "audiences" && <AudienceIndex />}
-      {route.kind === "audience" && <AudienceContent path={path} />}
-      {route.kind === "programmes" && <ProgrammesIndex />}
-      {route.kind === "programme" && <ProgrammeContent path={path} />}
-      {route.kind === "faqs" && <FaqContent />}
+      {route?.kind === "about" && <AboutContent />}
+      {route?.kind === "audiences" && <AudienceIndex />}
+      {route?.kind === "audience" && <AudienceContent path={path} />}
+      {route?.kind === "programmes" && <ProgrammesIndex />}
+      {route?.kind === "programme" && <ProgrammeContent path={path} />}
+      {route?.kind === "faqs" && <FaqContent />}
+      {route?.kind === "resources" && <ResourcesIndex />}
+      {route?.kind === "privacy" && <PrivacyPolicyContent />}
+      {article && <ResourceArticleContent article={article} />}
     </main>
   );
 }
@@ -397,6 +451,162 @@ function FaqContent() {
         <div className={styles.actions}>
           <ButtonLink href={createWhatsAppHref("a consultation")} target="_blank" rel="noreferrer">Ask Cedars</ButtonLink>
         </div>
+      </Container>
+    </section>
+  );
+}
+
+
+type ResourceCategory = {
+  id: string;
+  title: string;
+  description: string;
+};
+
+const resourceCategories: ResourceCategory[] = [
+  { id: "child-development", title: "Child Development", description: "Information about learning, development and everyday growth." },
+  { id: "behaviour-parenting", title: "Behaviour and Parenting", description: "Practical learning for parents and caregivers." },
+  { id: "autism-neurodevelopment", title: "Autism and Neurodevelopment", description: "Reviewed information about neurodevelopment and support." },
+  { id: "communication-language", title: "Communication and Language", description: "Information about communication and language support." },
+  { id: "learning-disabilities", title: "Learning Disabilities", description: "Resources about learning differences and educational support." },
+  { id: "special-education", title: "Special Education", description: "Guidance for families and professionals navigating special education." },
+  { id: "inclusive-schools", title: "Inclusive Schools", description: "Ideas and information for more inclusive learning environments." },
+  { id: "parent-education", title: "Parent Education", description: "Parent and caregiver learning materials from Cedars." },
+];
+
+type ResourceSection = {
+  heading: string;
+  paragraphs: string[];
+  bullets?: string[];
+};
+
+type ResourceArticle = {
+  slug: string;
+  title: string;
+  description: string;
+  categoryId: string;
+  publishedAt: string;
+  updatedAt?: string;
+  introduction: string;
+  sections: ResourceSection[];
+  image?: { src: string; alt: string; width: number; height: number };
+};
+
+const resourceArticles: ResourceArticle[] = [];
+
+function ResourcesIndex() {
+  return (
+    <>
+      <section className={styles.section}>
+        <Container>
+          <div className={styles.sectionHeading}>
+            <p className={styles.kicker}>Resources</p>
+            <h2>Practical information, shared with care.</h2>
+            <p>Explore topics relevant to families, educators and professionals. Cedars will publish articles here after their content has been reviewed.</p>
+          </div>
+          <div className={styles.cardGrid}>
+            {resourceCategories.map((category, index) => {
+              const articles = resourceArticles.filter((article) => article.categoryId === category.id);
+              return (
+                <article className={styles.card} id={category.id} key={category.id}>
+                  <span className={styles.number}>{String(index + 1).padStart(2, "0")}</span>
+                  <h3>{category.title}</h3>
+                  <p>{category.description}</p>
+                  {articles.length > 0 ? (
+                    <ul className={styles.articleList}>
+                      {articles.map((article) => (
+                        <li key={article.slug}>
+                          <Link className={styles.cardLink} href={`/resources/${article.slug}`}>{article.title}<span aria-hidden="true">→</span></Link>
+                        </li>
+                      ))}
+                    </ul>
+                  ) : (
+                    <p className={styles.resourceStatus}>Articles will be added here after review.</p>
+                  )}
+                </article>
+              );
+            })}
+          </div>
+        </Container>
+      </section>
+      <section className={styles.sectionAlt}>
+        <Container>
+          <div className={styles.prose}>
+            <h2>Have a question?</h2>
+            <p>Contact Cedars to ask about a topic or the support available for your family, school or institution.</p>
+            <div className={styles.actions}>
+              <ButtonLink href="/contact">Contact Cedars</ButtonLink>
+              <Link className={styles.cardLink} href="/who-we-work-with">Explore who we work with<span aria-hidden="true">→</span></Link>
+            </div>
+          </div>
+        </Container>
+      </section>
+    </>
+  );
+}
+
+function ResourceArticleContent({ article }: { article: ResourceArticle }) {
+  const category = resourceCategories.find((item) => item.id === article.categoryId);
+  const publishedDate = new Date(article.publishedAt);
+  return (
+    <section className={styles.section}>
+      <Container>
+        <article className={styles.article}>
+          <Link className={styles.cardLink} href="/resources">← All resources</Link>
+          <p className={styles.kicker}>{category?.title ?? "Resource"}</p>
+          <p className={styles.articleIntroduction}>{article.introduction}</p>
+          <div className={styles.articleMeta}>
+            <time dateTime={article.publishedAt}>{new Intl.DateTimeFormat("en-NG", { dateStyle: "long" }).format(publishedDate)}</time>
+            {article.updatedAt && <span>Updated {new Intl.DateTimeFormat("en-NG", { dateStyle: "long" }).format(new Date(article.updatedAt))}</span>}
+          </div>
+          {article.image && (
+            <Image
+              className={styles.articleImage}
+              src={article.image.src}
+              alt={article.image.alt}
+              width={article.image.width}
+              height={article.image.height}
+              sizes="(max-width: 760px) calc(100vw - 2.5rem), 50rem"
+            />
+          )}
+          <div className={styles.articleBody}>
+            {article.sections.map((section) => (
+              <section className={styles.articleSection} key={section.heading}>
+                <h2>{section.heading}</h2>
+                {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+                {section.bullets && (
+                  <ul>
+                    {section.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}
+                  </ul>
+                )}
+              </section>
+            ))}
+          </div>
+        </article>
+      </Container>
+    </section>
+  );
+}
+
+function PrivacyPolicyContent() {
+  return (
+    <section className={styles.section}>
+      <Container>
+        <article className={styles.prose}>
+          <div className={styles.privacyDraft} role="note">
+            <strong>Draft for Cedars review.</strong> This notice is a working draft and needs Cedars' review before it is treated as the final privacy policy.
+          </div>
+          <h2>Information you choose to share</h2>
+          <p>The enquiry forms ask for your name, email address, a message and, optionally, your phone number. The institutional form also asks for a school or institution name. Please do not send sensitive child medical or developmental records through a general enquiry.</p>
+          <h2>How enquiries are handled</h2>
+          <p>When you submit a form, the information is sent through Resend to Cedars at Cedars.sen@gmail.com so the team can respond. The website does not save enquiry details in a website database. Cedars and the services used to deliver and receive email may retain copies under their own systems and policies. Their retention periods and access practices need confirmation from Cedars.</p>
+          <h2>Other ways to contact Cedars</h2>
+          <p>The site also provides links to WhatsApp, phone, email and Google Maps. Choosing one of these links takes you to the relevant service or application, which handles information under its own privacy practices.</p>
+          <h2>Your questions</h2>
+          <p>For questions about an enquiry you have sent or this draft notice, contact Cedars using the details on the <Link href="/contact">Contact Us page</Link>.</p>
+          <h2>Details to confirm before publication</h2>
+          <p>Cedars should confirm the appropriate contact for privacy requests, how long enquiry emails are kept, who may access them, and any applicable legal or regulatory requirements before approving this notice.</p>
+        </article>
       </Container>
     </section>
   );
