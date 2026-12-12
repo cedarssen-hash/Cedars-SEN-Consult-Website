@@ -560,12 +560,12 @@ function PrivacyPolicyContent() {
       <Container>
         <article className={styles.prose}>
           <div className={styles.privacyDraft} role="note">
-            <strong>Draft for Cedars review.</strong> This notice is a working draft and needs Cedars' review before it is treated as the final privacy policy.
+            <strong>Draft for Cedars review.</strong> This notice is a working draft and needs Cedars&apos; review before it is treated as the final privacy policy.
           </div>
           <h2>Information you choose to share</h2>
           <p>The enquiry forms ask for your name, email address, a message and, optionally, your phone number. The institutional form also asks for a school or institution name. Please do not send sensitive child medical or developmental records through a general enquiry.</p>
           <h2>How enquiries are handled</h2>
-          <p>When you submit a form, the information is sent through Resend to Cedars at Cedars.sen@gmail.com so the team can respond. The website does not save enquiry details in a website database. To limit spam, the form endpoint also checks the sender's network address against a short-lived in-memory rate limit; that address is not included in the enquiry email. Cedars and the services used to deliver and receive email may retain copies under their own systems and policies. Their retention periods and access practices need confirmation from Cedars.</p>
+          <p>When you submit a form, the information is sent through Resend to Cedars at Cedars.sen@gmail.com so the team can respond. The website does not save enquiry details in a website database. To limit spam, the form endpoint also checks the sender&apos;s network address against a short-lived in-memory rate limit; that address is not included in the enquiry email. Cedars and the services used to deliver and receive email may retain copies under their own systems and policies. Their retention periods and access practices need confirmation from Cedars.</p>
           <h2>Other ways to contact Cedars</h2>
           <p>The site also provides links to WhatsApp, phone, email and Google Maps. Choosing one of these links takes you to the relevant service or application, which handles information under its own privacy practices.</p>
           <h2>Your questions</h2>
