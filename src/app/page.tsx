@@ -6,9 +6,16 @@ import { SectionHeading } from "@/components/ui/section-heading";
 import { serviceCategories } from "@/data/services";
 
 export const metadata: Metadata = {
-  title: "Home",
-  description:
-    "Professional assessment, developmental and educational support for children, families, schools and healthcare professionals in Ilorin, Nigeria.",
+  title: "Every Child Is Unique. Every Child Deserves the Opportunity to Thrive.",
+  description: "Professional assessment, developmental and educational support for children, families, schools and healthcare professionals in Ilorin, Nigeria.",
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    title: "Every Child Is Unique. Every Child Deserves the Opportunity to Thrive.",
+    description: "Professional assessment, developmental and educational support for children, families, schools and healthcare professionals in Ilorin, Nigeria.",
+    url: "/",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Cedars Special Needs Consult" }],
+  },
 };
 
 const whatsappUrl =
