@@ -18,6 +18,8 @@ export function Footer() {
               <li><Link href="/who-we-work-with">Who We Work With</Link></li>
               <li><Link href="/programmes">Programmes</Link></li>
               <li><Link href="/faqs">FAQs</Link></li>
+              <li><Link href="/resources">Resources</Link></li>
+              <li><Link href="/privacy-policy">Privacy Policy</Link></li>
               <li><Link href="/contact">Contact Us</Link></li>
             </ul>
           </div>
