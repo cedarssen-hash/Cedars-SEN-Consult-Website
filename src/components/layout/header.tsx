@@ -41,6 +41,7 @@ export function Header() {
             alt="Cedars Special Needs Consult"
             width={160}
             height={108}
+            sizes="120px"
             priority
             className="brand-logo"
           />
