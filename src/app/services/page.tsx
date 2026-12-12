@@ -9,6 +9,14 @@ import styles from "@/components/services/services.module.css";
 export const metadata: Metadata = {
   title: "Services",
   description: "Explore Cedars' therapeutic, educational and consultancy services for families, schools and healthcare professionals.",
+  alternates: { canonical: "/services" },
+  openGraph: {
+    type: "website",
+    title: "Services",
+    description: "Explore Cedars' therapeutic, educational and consultancy services for families, schools and healthcare professionals.",
+    url: "/services",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Cedars Special Needs Consult" }],
+  },
 };
 
 export default function ServicesPage() {
