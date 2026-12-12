@@ -8,7 +8,7 @@ This repository is dedicated to the public website. It is separate from the prof
 
 ## Current status
 
-**Phase 7 — QA and deployment preparation.** Phase 6 is in draft [PR #2](https://github.com/cedarssen-hash/Cedars-SEN-Consult-Website/pull/2). Phase 7 deployment guidance and environment placeholders are on the `codex/phase-7-qa-deployment` branch. The preview site builds and its routes load, but email delivery is not ready in Vercel Preview: the app needs `RESEND_API_KEY` and `RESEND_FROM_EMAIL` configured for that environment. See [Deployment checklist](./docs/DEPLOYMENT-CHECKLIST.md). Do not treat the draft Privacy Policy as final.
+**Phase 7 — QA and deployment preparation.** Phase 6 is in draft [PR #2](https://github.com/cedarssen-hash/Cedars-SEN-Consult-Website/pull/2). Phase 7 deployment guidance and environment placeholders are on the `codex/phase-7-qa-deployment` branch. The Preview build is ready, but email delivery still needs Vercel Preview variables available to the Phase 6/7 branches: `RESEND_API_KEY` is currently scoped to `codex/phase-5-contact`, and `RESEND_FROM_EMAIL` is not configured. See [Deployment checklist](./docs/DEPLOYMENT-CHECKLIST.md). The latest redeploy is from `main`, so it does not include the Phase 6/7 changes. Do not treat the draft Privacy Policy as final.
 
 ## Start here
 
