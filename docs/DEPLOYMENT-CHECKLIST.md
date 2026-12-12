@@ -18,19 +18,28 @@ Configure these in Vercel under **Settings → Environment Variables**. Never co
 
 | Variable | Preview | Production | Notes |
 | --- | --- | --- | --- |
-| `RESEND_API_KEY` | Required for preview email delivery | Required for live email delivery | Secret Resend API key; keep server-side. |
-| `RESEND_FROM_EMAIL` | Required for preview email delivery | Required for live email delivery | Sender address on a domain verified in Resend. |
+| `RESEND_API_KEY` | Required for Preview email delivery | Required for live email delivery | Secret Resend API key; keep server-side. The current Preview key is available to all Preview branches. |
+| `RESEND_FROM_EMAIL` | Add after Cedars has a verified sending domain | Required for live email delivery | Use a sender address on a domain verified in Resend. |
 | `NEXT_PUBLIC_SITE_URL` | Optional | Set to the confirmed canonical HTTPS origin | Used for canonical metadata, sitemap, and robots host. |
 
 Use `.env.example` only as a placeholder reference. Add real secrets in Vercel, not in GitHub, chat, or browser code. Redeploy after changing environment variables.
+
+## Deferred email delivery check
+
+Email delivery is unverified because Cedars' sender domain is not ready. This check is deferred until production launch preparation; the site must not be treated as ready to launch until it passes.
+
+1. Verify the sender domain in Resend.
+2. Add `RESEND_FROM_EMAIL` for all Preview branches in Vercel, using the verified sender address.
+3. Redeploy the `codex/phase-7-qa-deployment` branch to Preview.
+4. Submit synthetic, non-sensitive test enquiries through both the general and institutional forms. Confirm receipt at Cedars.sen@gmail.com and verify reply-to. Do not include child medical or developmental information.
+5. After Preview delivery passes, configure the required Resend variables in Production and get explicit approval before the production deployment.
 
 ## Checks before launch
 
 - [ ] Cedars reviews and approves the draft Privacy Policy, including privacy contact, enquiry retention, access, and applicable requirements.
 - [ ] Cedars approves the published site content and confirms contact information.
+- [ ] Preview email delivery passes for both general and institutional forms after the sender domain is verified.
 - [ ] Confirm the production environment has the Resend sender and API key configured.
-- [ ] Submit one clearly labelled, non-sensitive test enquiry from the Preview environment; confirm receipt at Cedars.sen@gmail.com and that reply-to is correct.
-- [ ] Check both general and institutional form validation and delivery. Do not include child medical or developmental information.
 - [ ] Verify the production build, lint, and TypeScript checks in GitHub Actions for the final commit.
 - [ ] Inspect Preview on desktop, tablet, and mobile. Check keyboard focus, navigation, form labels/errors, image alt text, contrast, and console errors.
 - [ ] Check internal links, WhatsApp number, phone/email links, sitemap.xml, robots.txt, canonical URLs, and the Open Graph image.
