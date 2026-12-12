@@ -9,6 +9,14 @@ import styles from "./contact.module.css";
 export const metadata: Metadata = {
   title: "Contact Us",
   description: "Contact Cedars Special Needs Consult about family support, school services, professional referrals or a consultation in Ilorin, Nigeria.",
+  alternates: { canonical: "/contact" },
+  openGraph: {
+    type: "website",
+    title: "Contact Us",
+    description: "Contact Cedars Special Needs Consult about family support, school services, professional referrals or a consultation in Ilorin, Nigeria.",
+    url: "/contact",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Cedars Special Needs Consult" }],
+  },
 };
 
 const address = "Suite 3, Legislative Arcade, Irewolede, New Yidi Road, Ilorin, Kwara State, Nigeria";
