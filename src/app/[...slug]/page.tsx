@@ -166,6 +166,7 @@ export async function generateMetadata({
         description: route.description,
         url: `/${path}`,
         type: "website",
+        images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Cedars Special Needs Consult" }],
       },
     };
   }
@@ -181,6 +182,7 @@ export async function generateMetadata({
         url: `/resources/${article.slug}`,
         type: "article",
         publishedTime: article.publishedAt,
+        images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Cedars Special Needs Consult" }],
       },
     };
   }
