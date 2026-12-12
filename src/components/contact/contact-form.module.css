@@ -49,3 +49,10 @@
   .fieldFull { grid-column: auto; }
   .submit { width: 100%; }
 }
+
+
+.consent { display: flex; align-items: flex-start; gap: .7rem; }
+.consent input { flex: 0 0 auto; width: 1.15rem; height: 1.15rem; margin: .15rem 0 0; accent-color: var(--forest); }
+.consent input:focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
+.consent label { color: var(--charcoal-muted); font-size: .88rem; line-height: 1.5; }
+.consent a { color: var(--forest); font-weight: 700; text-underline-offset: .2rem; }
