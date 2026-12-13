@@ -1,17 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import { ButtonLink } from "@/components/ui/button-link";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { serviceCategories } from "@/data/services";
 
 export const metadata: Metadata = {
-  title: "Every Child Is Unique. Every Child Deserves the Opportunity to Thrive.",
-  description: "Professional assessment, developmental and educational support for children, families, schools and healthcare professionals in Ilorin, Nigeria.",
+  title: "Holistic Care for your Child's Developmental Journey.",
+  description: "Evidence-based therapy, intervention and inclusion consultancy to empower individuals, strengthen families and build inclusive learning environments for children.",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
-    title: "Every Child Is Unique. Every Child Deserves the Opportunity to Thrive.",
+    title: "Holistic Care for your Child's Developmental Journey.",
     description: "Professional assessment, developmental and educational support for children, families, schools and healthcare professionals in Ilorin, Nigeria.",
     url: "/",
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Cedars Special Needs Consult" }],
@@ -87,13 +88,10 @@ export default function HomePage() {
                 Cedars Special Needs Consult · Ilorin, Nigeria
               </p>
               <h1 id="home-title">
-                Every Child Is Unique. Every Child Deserves the Opportunity to Thrive.
+                Holistic Care for your Child's Developmental Journey.
               </h1>
               <p className="home-hero-description">
-                Cedars Special Needs Consult provides professional assessment,
-                behavioural and developmental support, educational services and
-                practical guidance for children, families, schools and
-                healthcare institutions.
+                Evidence-based therapy, intervention and inclusion consultancy to empower individuals, strengthen families and build inclusive learning environments for children.
               </p>
               <div className="button-row">
                 <ButtonLink href={whatsappUrl} className="button-link--highlight" target="_blank" rel="noreferrer">
@@ -107,16 +105,16 @@ export default function HomePage() {
                 Information for families, schools and healthcare professionals.
               </p>
             </div>
-            <div className="hero-illustration" aria-hidden="true">
-              <span className="hero-ring hero-ring--outer" />
-              <span className="hero-ring hero-ring--inner" />
-              <div className="hero-center">
-                <span className="hero-center-dot" />
-                <span>See the whole child</span>
-              </div>
-              <span className="hero-label hero-label--family">Families</span>
-              <span className="hero-label hero-label--school">Schools</span>
-              <span className="hero-label hero-label--health">Healthcare</span>
+            <div className="hero-image-frame">
+              <Image
+                className="hero-image"
+                src="/images/logo/30%20Black%20History%20Month%20Crafts%20That%20Kids%20Will%20Love.jpg"
+                alt="A child creating art with an adult supporting her"
+                width={688}
+                height={471}
+                priority
+                sizes="(max-width: 850px) 90vw, 40vw"
+              />
             </div>
           </div>
         </Container>
