@@ -19,8 +19,8 @@ const routes: Record<string, RouteInfo> = {
     kind: "about",
   },
   "who-we-work-with": {
-    title: "Who We Work With",
-    description: "Information for families, K–12 schools, children's hospitals and healthcare professionals.",
+    title: "Empowering Families. Enabling Inclusive Education. Advancing Developmental Care.",
+    description: "We help families understand and support their child's unique needs, equip schools to create inclusive learning environments where every learner can thrive, and partner with healthcare professionals to deliver comprehensive interventions for children and individuals with special needs.",
     kind: "audiences",
   },
   "who-we-work-with/families": {
