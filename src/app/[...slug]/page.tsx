@@ -19,8 +19,8 @@ const routes: Record<string, RouteInfo> = {
     kind: "about",
   },
   "who-we-work-with": {
-    title: "Who We Work With",
-    description: "Information for families, K–12 schools, children's hospitals and healthcare professionals.",
+    title: "Empowering Families. Enabling Inclusive Education. Advancing Developmental Care.",
+    description: "We help families understand and support their child's unique needs, equip schools to create inclusive learning environments where every learner can thrive, and partner with healthcare professionals to deliver comprehensive interventions for children and individuals with special needs.",
     kind: "audiences",
   },
   "who-we-work-with/families": {
@@ -231,8 +231,8 @@ function AudienceIndex() {
       <Container>
         <div className={styles.sectionHeading}>
           <p className={styles.kicker}>Choose a starting point</p>
-          <h2>Information for the people around every learner.</h2>
-          <p>Explore information and support options relevant to your family, school or healthcare setting.</p>
+          <h2>The Right Support. The Right Partnership. Meaningful Progress.</h2>
+          <p>We provide tailored solutions that empower families, strengthen inclusive education and support healthcare professionals in addressing developmental, behavioural and learning needs.</p>
         </div>
         <div className={styles.cardGrid}>
           {audienceItems.map((audience, index) => (
