@@ -231,8 +231,8 @@ function AudienceIndex() {
       <Container>
         <div className={styles.sectionHeading}>
           <p className={styles.kicker}>Choose a starting point</p>
-          <h2>Information for the people around every learner.</h2>
-          <p>Explore information and support options relevant to your family, school or healthcare setting.</p>
+          <h2>The Right Support. The Right Partnership. Meaningful Progress.</h2>
+          <p>We provide tailored solutions that empower families, strengthen inclusive education and support healthcare professionals in addressing developmental, behavioural and learning needs.</p>
         </div>
         <div className={styles.cardGrid}>
           {audienceItems.map((audience, index) => (
