@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
+import Link from "next/link";
 import styles from "./contact-form.module.css";
 
 type InquiryKind = "general" | "institutional";
@@ -75,6 +76,13 @@ export function ContactForm({ kind }: ContactFormProps) {
           <textarea id={`message-${prefix}`} name="message" rows={5} minLength={10} maxLength={2000} required />
           <p className={styles.fieldHint}>Please do not include sensitive child medical or developmental records.</p>
         </div>
+      </div>
+
+      <div className={styles.consent}>
+        <input id={`consent-${prefix}`} name="consent" type="checkbox" value="true" required />
+        <label htmlFor={`consent-${prefix}`}>
+          I agree Cedars may use the details in this enquiry to respond, as described in the <Link href="/privacy-policy">draft Privacy Policy</Link>.
+        </label>
       </div>
 
       <button className={styles.submit} type="submit" disabled={status === "sending"}>
