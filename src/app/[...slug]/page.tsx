@@ -21,8 +21,8 @@ const routes: Record<string, RouteInfo> = {
     kind: "about",
   },
   "who-we-work-with": {
-    title: "Who We Work With",
-    description: "Information for families, K–12 schools, children's hospitals and healthcare professionals.",
+    title: "Empowering Families. Enabling Inclusive Education. Advancing Developmental Care.",
+    description: "We help families understand and support their child's unique needs, equip schools to create inclusive learning environments where every learner can thrive, and partner with healthcare professionals to deliver comprehensive interventions for children and individuals with special needs.",
     kind: "audiences",
   },
   "who-we-work-with/families": {
@@ -127,13 +127,20 @@ const programmeItems = [
     eyebrow: "Parent learning",
     description: "A parent-focused webinar programme about child development, behaviour, parenting and related topics.",
     detail: "The Parent's Playbook shares parent-focused learning. Programme dates, topics, speakers and registration details will be shared when confirmed.",
+    upcomingEvent: null,
   },
   {
     route: "programmes/quarterly-outreach",
     title: "Quarterly Outreach",
     eyebrow: "Community awareness",
     description: "An awareness and community outreach initiative offering information and free consultation opportunities.",
-    detail: "Quarterly Outreach is an awareness and community outreach initiative. Upcoming dates, locations and participation details will be shared when confirmed.",
+    detail: "Quarterly Outreach is an awareness and community outreach initiative offering information and free consultation opportunities. The next event is listed below.",
+    upcomingEvent: {
+      title: "Free Family Consultation Outreach",
+      date: "8–9 January 2027",
+      location: "Suit 9 Legislative Arcade, Irewolede, Off Yidi Road, Ilorin, Kwara State.",
+      url: "https://luma.com/1mb71vc8",
+    },
   },
 ];
 
@@ -288,8 +295,8 @@ function AudienceIndex() {
       <Container>
         <div className={styles.sectionHeading}>
           <p className={styles.kicker}>Choose a starting point</p>
-          <h2>Information for the people around every learner.</h2>
-          <p>Explore information and support options relevant to your family, school or healthcare setting.</p>
+          <h2>The Right Support. The Right Partnership. Meaningful Progress.</h2>
+          <p>We provide tailored solutions that empower families, strengthen inclusive education and support healthcare professionals in addressing developmental, behavioural and learning needs.</p>
         </div>
         <div className={styles.cardGrid}>
           {audienceItems.map((audience, index) => (
@@ -372,7 +379,7 @@ function ProgrammesIndex() {
           <div className={styles.sectionHeading}>
             <p className={styles.kicker}>Programmes</p>
             <h2>Learning and connection for families and communities.</h2>
-            <p>Explore Cedars programmes. Dates, locations and registration details will be shared when confirmed.</p>
+            <p>Explore Cedars programmes and their current updates.</p>
           </div>
           <div className={styles.cardGrid}>
             {programmeItems.map((item, index) => (
@@ -381,6 +388,14 @@ function ProgrammesIndex() {
                 <span className={styles.number}>{String(index + 1).padStart(2, "0")}</span>
                 <h3>{item.title}</h3>
                 <p>{item.description}</p>
+                {item.upcomingEvent && (
+                  <div className={styles.notice}>
+                    <h4>{item.upcomingEvent.title}</h4>
+                    <p><strong>Date:</strong> {item.upcomingEvent.date}</p>
+                    <p><strong>Location:</strong> {item.upcomingEvent.location}</p>
+                    <a className={styles.cardLink} href={item.upcomingEvent.url} target="_blank" rel="noreferrer">View event and register on Luma <span aria-hidden="true">→</span></a>
+                  </div>
+                )}
                 <Link className={styles.cardLink} href={"/" + item.route}>Programme information <span aria-hidden="true">→</span></Link>
               </article>
             ))}
@@ -411,10 +426,19 @@ function ProgrammeContent({ path }: { path: string }) {
             <h2>{programme.title}</h2>
             <p>{programme.detail}</p>
           </div>
-          <div className={styles.notice}>
-            <h3>Programme details</h3>
-            <p>Dates, topics, speakers, locations and registration information will be shared once confirmed.</p>
-          </div>
+          {programme.upcomingEvent ? (
+            <div className={styles.notice}>
+              <h3>Upcoming event: {programme.upcomingEvent.title}</h3>
+              <p><strong>Date:</strong> {programme.upcomingEvent.date}</p>
+              <p><strong>Location:</strong> {programme.upcomingEvent.location}</p>
+              <a className={styles.cardLink} href={programme.upcomingEvent.url} target="_blank" rel="noreferrer">View event and register on Luma <span aria-hidden="true">→</span></a>
+            </div>
+          ) : (
+            <div className={styles.notice}>
+              <h3>Programme details</h3>
+              <p>Dates, topics, speakers, locations and registration information will be shared once confirmed.</p>
+            </div>
+          )}
         </Container>
       </section>
       <section className={styles.sectionAlt}>
