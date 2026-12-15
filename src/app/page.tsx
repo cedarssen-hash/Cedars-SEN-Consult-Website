@@ -88,7 +88,7 @@ export default function HomePage() {
                 Cedars Special Needs Consult · Ilorin, Nigeria
               </p>
               <h1 id="home-title">
-                Holistic Care for your Child's Developmental Journey.
+                Holistic Care for your Child&apos;s Developmental Journey.
               </h1>
               <p className="home-hero-description">
                 Evidence-based therapy, intervention and inclusion consultancy to empower individuals, strengthen families and build inclusive learning environments for children.
