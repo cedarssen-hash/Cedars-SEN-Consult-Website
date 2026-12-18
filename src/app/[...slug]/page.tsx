@@ -62,133 +62,8 @@ const routes: Record<string, RouteInfo> = {
   },
   "privacy-policy": {
     title: "Privacy Policy",
-    description: # Privacy Policy
-
-**Last updated:** [Insert publication date]
-
-At Cedars Special Needs Consult, we respect your privacy and are committed to protecting your personal information. This Privacy Policy explains how we collect, use and protect information when you visit our website or engage with us through our online services.
-
-## 1. Information We Collect
-
-When you visit our website, submit an enquiry, request a consultation or contact our team, we may collect the following information:
-
-- Full name.
-- Email address.
-- Telephone number.
-- Professional designation or occupation.
-- School or organisation details, where applicable.
-- Service interests and enquiry details.
-- Information you voluntarily provide through our website forms.
-
-We may also collect technical information, such as your IP address, browser type, device information and website usage data, to support website functionality and security.
-
-## 2. How We Use Your Information
-
-We use the information collected through our website to:
-
-- Respond to enquiries and provide information about our services.
-- Process consultation and appointment requests.
-- Respond to school consultancy and institutional enquiries.
-- Facilitate professional referral enquiries from healthcare practitioners.
-- Manage registrations for workshops, webinars and outreach programmes.
-- Improve our website functionality and user experience.
-- Maintain website security and prevent misuse.
-- Comply with applicable legal and regulatory obligations.
-
-We process personal information on appropriate lawful grounds in accordance with the Nigeria Data Protection Act 2023, including consent, responding to service requests, legitimate interests and legal obligations, where applicable.
-
-## 3. Children's Privacy and Sensitive Information
-
-As an organisation supporting children and individuals with special educational needs, we recognise the importance of protecting children's privacy and sensitive personal information.
-
-Our website enquiry forms are intended for parents, guardians, caregivers, educators, healthcare professionals and other authorised adults.
-
-Please do not submit confidential medical records, diagnostic reports, assessment documents or detailed personal information about a child through our general website forms.
-
-Where such information is required for assessment or intervention services, our team will provide guidance on an appropriate method of submission.
-
-Information collected during formal assessments, therapy and educational interventions is subject to separate privacy and confidentiality arrangements.
-
-## 4. Information Sharing
-
-We do not sell or rent your personal information.
-
-We may share information with authorised personnel and trusted third-party service providers where necessary to operate our website, respond to enquiries or deliver requested services.
-
-These may include website hosting, email delivery, communication and event registration service providers.
-
-We may also disclose information where required by law or necessary to protect the rights, safety and welfare of individuals.
-
-Where service providers process personal information outside Nigeria, applicable data protection requirements and safeguards will apply.
-
-## 5. Cookies and Website Analytics
-
-Our website may use cookies and similar technologies to:
-
-- Support essential website functionality.
-- Remember user preferences.
-- Understand website usage.
-- Improve website performance and user experience.
-
-Where non-essential cookies are used and consent is required, we will request your consent before activating them.
-
-You may manage your cookie preferences through available website controls or your browser settings.
-
-## 6. Third-Party Links
-
-Our website may contain links to external platforms, including WhatsApp, Instagram, LinkedIn, X (formerly Twitter) and event registration platforms.
-
-These platforms operate under their own privacy policies. We encourage you to review their privacy practices before providing personal information.
-
-## 7. Marketing and Communications
-
-Where you have provided appropriate consent, we may send you information about our services, educational resources, webinars, workshops and community outreach programmes.
-
-You may opt out of promotional communications at any time by contacting us or using an available unsubscribe option.
-
-## 8. Data Security and Retention
-
-We take reasonable technical and organisational measures to protect your personal information against unauthorised access, disclosure, misuse and loss.
-
-Personal information collected through our website is retained only for as long as necessary to fulfil the purpose for which it was collected, respond to your requests and comply with applicable legal obligations.
-
-While we take reasonable precautions, no method of electronic transmission or storage is completely secure.
-
-## 9. Your Privacy Rights
-
-In accordance with the Nigeria Data Protection Act 2023, you have the right, subject to applicable legal conditions, to:
-
-- Request access to your personal information.
-- Request correction of inaccurate or incomplete information.
-- Request deletion of your personal information.
-- Object to or request restrictions on certain processing activities.
-- Request data portability, where applicable.
-- Withdraw consent where processing is based on consent.
-- Exercise applicable rights concerning automated decision-making.
-- Lodge a complaint with the Nigeria Data Protection Commission (NDPC).
-
-To exercise any of these rights, please contact us using the details below.
-
-## 10. Changes to This Privacy Policy
-
-We may update this Privacy Policy periodically to reflect changes to our website, services or applicable legal requirements.
-
-Any updates will be published on this page with a revised date.
-
-## 11. Contact Us
-
-If you have questions, concerns or requests regarding this Privacy Policy or the handling of your personal information, please contact us.
-
-**Cedars Special Needs Consult**
-
-Ilorin, Kwara State, Nigeria.
-
-**Email:** cedars.sen@gmail.com
-
-**Telephone:** +234 813 561 8486
-
-You may also contact the Nigeria Data Protection Commission at [www.ndpc.gov.ng](https://ndpc.gov.ng).
-
+    description: "Cedars Special Needs Consult's privacy policy for website visitors and enquiries.",
+    kind: "privacy",
   },
   faqs: {
     title: "Frequently Asked Questions",
@@ -709,18 +584,101 @@ function PrivacyPolicyContent() {
       <Container>
         <article className={styles.prose}>
           <div className={styles.privacyDraft} role="note">
-            <strong>Draft for Cedars review.</strong> This notice is a working draft and needs Cedars&apos; review before it is treated as the final privacy policy.
+            <strong>Draft for Cedars review.</strong> This policy remains a draft until Cedars completes its review.
           </div>
-          <h2>Information you choose to share</h2>
-          <p>The enquiry forms ask for your name, email address, a message and, optionally, your phone number. The institutional form also asks for a school or institution name. Please do not send sensitive child medical or developmental records through a general enquiry.</p>
-          <h2>How enquiries are handled</h2>
-          <p>When you submit a form, the information is sent through Resend to Cedars at Cedars.sen@gmail.com so the team can respond. The website does not save enquiry details in a website database. To limit spam, the form endpoint also checks the sender&apos;s network address against a short-lived in-memory rate limit; that address is not included in the enquiry email. Cedars and the services used to deliver and receive email may retain copies under their own systems and policies. Their retention periods and access practices need confirmation from Cedars.</p>
-          <h2>Other ways to contact Cedars</h2>
-          <p>The site also provides links to WhatsApp, phone, email and Google Maps. Choosing one of these links takes you to the relevant service or application, which handles information under its own privacy practices.</p>
-          <h2>Your questions</h2>
-          <p>For questions about an enquiry you have sent or this draft notice, contact Cedars using the details on the <Link href="/contact">Contact Us page</Link>.</p>
-          <h2>Details to confirm before publication</h2>
-          <p>Cedars should confirm the appropriate contact for privacy requests, how long enquiry emails are kept, who may access them, and any applicable legal or regulatory requirements before approving this notice.</p>
+          <p><strong>Last updated:</strong> [Insert publication date]</p>
+          <p>At Cedars Special Needs Consult, we respect your privacy and are committed to protecting your personal information. This Privacy Policy explains how we collect, use and protect information when you visit our website or engage with us through our online services.</p>
+
+          <h2>1. Information We Collect</h2>
+          <p>When you visit our website, submit an enquiry, request a consultation or contact our team, we may collect the following information:</p>
+          <ul>
+            <li>Full name.</li>
+            <li>Email address.</li>
+            <li>Telephone number.</li>
+            <li>Professional designation or occupation.</li>
+            <li>School or organisation details, where applicable.</li>
+            <li>Service interests and enquiry details.</li>
+            <li>Information you voluntarily provide through our website forms.</li>
+          </ul>
+          <p>We may also collect technical information, such as your IP address, browser type, device information and website usage data, to support website functionality and security.</p>
+
+          <h2>2. How We Use Your Information</h2>
+          <p>We use the information collected through our website to:</p>
+          <ul>
+            <li>Respond to enquiries and provide information about our services.</li>
+            <li>Process consultation and appointment requests.</li>
+            <li>Respond to school consultancy and institutional enquiries.</li>
+            <li>Facilitate professional referral enquiries from healthcare practitioners.</li>
+            <li>Manage registrations for workshops, webinars and outreach programmes.</li>
+            <li>Improve our website functionality and user experience.</li>
+            <li>Maintain website security and prevent misuse.</li>
+            <li>Comply with applicable legal and regulatory obligations.</li>
+          </ul>
+          <p>We process personal information on appropriate lawful grounds in accordance with the Nigeria Data Protection Act 2023, including consent, responding to service requests, legitimate interests and legal obligations, where applicable.</p>
+
+          <h2>3. Children&apos;s Privacy and Sensitive Information</h2>
+          <p>As an organisation supporting children and individuals with special educational needs, we recognise the importance of protecting children&apos;s privacy and sensitive personal information.</p>
+          <p>Our website enquiry forms are intended for parents, guardians, caregivers, educators, healthcare professionals and other authorised adults.</p>
+          <p>Please do not submit confidential medical records, diagnostic reports, assessment documents or detailed personal information about a child through our general website forms.</p>
+          <p>Where such information is required for assessment or intervention services, our team will provide guidance on an appropriate method of submission.</p>
+          <p>Information collected during formal assessments, therapy and educational interventions is subject to separate privacy and confidentiality arrangements.</p>
+
+          <h2>4. Information Sharing</h2>
+          <p>We do not sell or rent your personal information.</p>
+          <p>We may share information with authorised personnel and trusted third-party service providers where necessary to operate our website, respond to enquiries or deliver requested services.</p>
+          <p>These may include website hosting, email delivery, communication and event registration service providers.</p>
+          <p>We may also disclose information where required by law or necessary to protect the rights, safety and welfare of individuals.</p>
+          <p>Where service providers process personal information outside Nigeria, applicable data protection requirements and safeguards will apply.</p>
+
+          <h2>5. Cookies and Website Analytics</h2>
+          <p>Our website may use cookies and similar technologies to:</p>
+          <ul>
+            <li>Support essential website functionality.</li>
+            <li>Remember user preferences.</li>
+            <li>Understand website usage.</li>
+            <li>Improve website performance and user experience.</li>
+          </ul>
+          <p>Where non-essential cookies are used and consent is required, we will request your consent before activating them.</p>
+          <p>You may manage your cookie preferences through available website controls or your browser settings.</p>
+
+          <h2>6. Third-Party Links</h2>
+          <p>Our website may contain links to external platforms, including WhatsApp, Instagram, LinkedIn, X (formerly Twitter) and event registration platforms.</p>
+          <p>These platforms operate under their own privacy policies. We encourage you to review their privacy practices before providing personal information.</p>
+
+          <h2>7. Marketing and Communications</h2>
+          <p>Where you have provided appropriate consent, we may send you information about our services, educational resources, webinars, workshops and community outreach programmes.</p>
+          <p>You may opt out of promotional communications at any time by contacting us or using an available unsubscribe option.</p>
+
+          <h2>8. Data Security and Retention</h2>
+          <p>We take reasonable technical and organisational measures to protect your personal information against unauthorised access, disclosure, misuse and loss.</p>
+          <p>Personal information collected through our website is retained only for as long as necessary to fulfil the purpose for which it was collected, respond to your requests and comply with applicable legal obligations.</p>
+          <p>While we take reasonable precautions, no method of electronic transmission or storage is completely secure.</p>
+
+          <h2>9. Your Privacy Rights</h2>
+          <p>In accordance with the Nigeria Data Protection Act 2023, you have the right, subject to applicable legal conditions, to:</p>
+          <ul>
+            <li>Request access to your personal information.</li>
+            <li>Request correction of inaccurate or incomplete information.</li>
+            <li>Request deletion of your personal information.</li>
+            <li>Object to or request restrictions on certain processing activities.</li>
+            <li>Request data portability, where applicable.</li>
+            <li>Withdraw consent where processing is based on consent.</li>
+            <li>Exercise applicable rights concerning automated decision-making.</li>
+            <li>Lodge a complaint with the Nigeria Data Protection Commission (NDPC).</li>
+          </ul>
+          <p>To exercise any of these rights, please contact us using the details below.</p>
+
+          <h2>10. Changes to This Privacy Policy</h2>
+          <p>We may update this Privacy Policy periodically to reflect changes to our website, services or applicable legal requirements.</p>
+          <p>Any updates will be published on this page with a revised date.</p>
+
+          <h2>11. Contact Us</h2>
+          <p>If you have questions, concerns or requests regarding this Privacy Policy or the handling of your personal information, please contact us.</p>
+          <p><strong>Cedars Special Needs Consult</strong></p>
+          <p>Ilorin, Kwara State, Nigeria.</p>
+          <p><strong>Email:</strong> cedars.sen@gmail.com</p>
+          <p><strong>Telephone:</strong> +234 813 561 561 8486</p>
+          <p>You may also contact the Nigeria Data Protection Commission at <a href="https://ndpc.gov.ng">www.ndpc.gov.ng</a>.</p>
         </article>
       </Container>
     </section>
