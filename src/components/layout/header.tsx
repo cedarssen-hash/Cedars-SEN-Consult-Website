@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ButtonLink } from "@/components/ui/button-link";
 import { ServicesMenu } from "@/components/services/services-menu";
+import { MobileMenu } from "@/components/layout/mobile-menu";
 
 const navigation = [
   { label: "Who We Work With", href: "/who-we-work-with" },
@@ -55,15 +56,9 @@ export function Header() {
             Chat on WhatsApp
           </Link>
         </div>
-        <details className="mobile-menu">
-          <summary aria-label="Open navigation menu">
-            <span className="menu-glyph" aria-hidden="true"><span /></span>
-            <span className="sr-only">Menu</span>
-          </summary>
-          <nav className="mobile-nav" aria-label="Mobile navigation">
-            <NavigationLinks mobile />
-          </nav>
-        </details>
+        <MobileMenu>
+          <NavigationLinks mobile />
+        </MobileMenu>
       </div>
     </header>
   );
