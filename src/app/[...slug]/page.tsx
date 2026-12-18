@@ -677,7 +677,7 @@ function PrivacyPolicyContent() {
           <p><strong>Cedars Special Needs Consult</strong></p>
           <p>Ilorin, Kwara State, Nigeria.</p>
           <p><strong>Email:</strong> cedars.sen@gmail.com</p>
-          <p><strong>Telephone:</strong> +234 813 561 561 8486</p>
+          <p><strong>Telephone:</strong> +234 813 561 8486</p>
           <p>You may also contact the Nigeria Data Protection Commission at <a href="https://ndpc.gov.ng">www.ndpc.gov.ng</a>.</p>
         </article>
       </Container>
