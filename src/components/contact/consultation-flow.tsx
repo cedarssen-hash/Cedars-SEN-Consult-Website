@@ -59,6 +59,7 @@ const content = {
 export function ConsultationFlow() {
   const [kind, setKind] = useState<InquiryKind>("general");
   const selected = content[kind];
+  const selectionAnnouncement = kind === "general" ? "Showing the family and individual support enquiry form and consultation guidance." : "Showing the schools and institutions enquiry form and consultation guidance.";
 
   return (
     <section className={styles.flow} aria-label="Choose an enquiry and learn what to expect">
@@ -74,6 +75,7 @@ export function ConsultationFlow() {
             <span>Schools and institutions</span>
           </label>
         </fieldset>
+        <p className={styles.visuallyHidden} role="status" aria-live="polite">{selectionAnnouncement}</p>
 
         <section className={styles.formPanel} aria-labelledby="consultation-form-title">
           <p className={styles.kicker}>{selected.formLabel}</p>
@@ -82,7 +84,7 @@ export function ConsultationFlow() {
           <ContactForm kind={kind} />
         </section>
 
-        <section className={styles.journey} aria-labelledby="journey-title" aria-live="polite">
+        <section className={styles.journey} aria-labelledby="journey-title">
           <p className={styles.kicker}>What happens next?</p>
           <h2 id="journey-title">{selected.journeyTitle}</h2>
           <p className={styles.intro}>{selected.journeyDescription}</p>
@@ -99,7 +101,7 @@ export function ConsultationFlow() {
           </ol>
         </section>
 
-        <section className={styles.includes} aria-labelledby="includes-title" aria-live="polite">
+        <section className={styles.includes} aria-labelledby="includes-title">
           <div className={styles.includesHeading}>
             <h2 id="includes-title">{selected.includesTitle}</h2>
             <p>{selected.includesDescription}</p>
