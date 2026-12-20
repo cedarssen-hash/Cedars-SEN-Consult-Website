@@ -324,3 +324,45 @@
     flex-direction: column;
   }
 }
+
+.assessmentIntro {
+  max-width: 58rem;
+  margin: 1.5rem 0 2rem;
+}
+.assessmentIntro p {
+  margin: 0 0 1rem;
+  color: var(--charcoal-muted);
+  line-height: 1.75;
+}
+.assessmentIntro p:last-child { margin-bottom: 0; }
+.assessmentGrid { gap: 1rem; }
+.assessmentCard {
+  padding: clamp(1.25rem, 2.8vw, 1.8rem);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--sage);
+  border-radius: .85rem;
+  background: var(--white);
+  box-shadow: var(--shadow-soft);
+}
+.assessmentCardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+.assessmentIcon {
+  display: grid;
+  place-items: center;
+  width: 2.8rem;
+  height: 2.8rem;
+  border-radius: 50%;
+  background: var(--sage-light);
+  color: var(--forest);
+}
+.assessmentIcon svg { display: block; }
+.assessmentNumber {
+  color: var(--amber-deep);
+  font-size: .82rem;
+  font-weight: 800;
+  letter-spacing: .08em;
+}
