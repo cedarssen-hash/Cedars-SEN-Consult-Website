@@ -25,7 +25,7 @@ function NavigationLinks({ mobile = false }: { mobile?: boolean }) {
       ))}
       {mobile && (
         <Link className="mobile-whatsapp-link" href={whatsappUrl} target="_blank" rel="noreferrer">
-          Chat on WhatsApp
+          Chat on WhatsApp <span className="sr-only">(opens in a new tab)</span>
         </Link>
       )}
     </>
@@ -53,7 +53,7 @@ export function Header() {
         <div className="header-actions">
           <ButtonLink href="/contact" className="header-booking">Book a consultation</ButtonLink>
           <Link className="header-whatsapp" href={whatsappUrl} target="_blank" rel="noreferrer">
-            Chat on WhatsApp
+            Chat on WhatsApp <span className="sr-only">(opens in a new tab)</span>
           </Link>
         </div>
         <MobileMenu>
