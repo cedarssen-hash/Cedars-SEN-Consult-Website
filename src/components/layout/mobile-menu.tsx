@@ -1,9 +1,10 @@
 "use client";
 
-import { type MouseEvent, type ReactNode, useRef } from "react";
+import { type MouseEvent, type ReactNode, useRef, useState } from "react";
 
 export function MobileMenu({ children }: { children: ReactNode }) {
   const menu = useRef<HTMLDetailsElement>(null);
+  const [isOpen, setIsOpen] = useState(false);
 
   function closeAfterNavigation(event: MouseEvent<HTMLDetailsElement>) {
     if (
@@ -15,12 +16,23 @@ export function MobileMenu({ children }: { children: ReactNode }) {
   }
 
   return (
-    <details className="mobile-menu" ref={menu} onClick={closeAfterNavigation}>
-      <summary aria-label="Open navigation menu">
+    <details
+      className="mobile-menu"
+      ref={menu}
+      onClick={closeAfterNavigation}
+      onToggle={(event) => setIsOpen(event.currentTarget.open)}
+    >
+      <summary
+        aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
+        aria-expanded={isOpen}
+        aria-controls="mobile-navigation"
+      >
         <span className="menu-glyph" aria-hidden="true"><span /></span>
-        <span className="sr-only">Menu</span>
+        <span className="sr-only">
+          {isOpen ? "Close navigation menu" : "Open navigation menu"}
+        </span>
       </summary>
-      <nav className="mobile-nav" aria-label="Mobile navigation">
+      <nav id="mobile-navigation" className="mobile-nav" aria-label="Mobile navigation">
         {children}
       </nav>
     </details>
