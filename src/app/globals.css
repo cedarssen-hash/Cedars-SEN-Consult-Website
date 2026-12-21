@@ -229,6 +229,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   .header-whatsapp { display: none; }
 }
 @media (max-width: 850px) {
+  .whatsapp-float { display: none; }
   .header-inner { min-height: 5.25rem; }
   .brand { width: 7rem; height: 4.8rem; }
   .desktop-nav, .header-booking { display: none; }
