@@ -63,10 +63,7 @@ export function ServiceCategoryPage({ category }: ServiceCategoryPageProps) {
                 id="assessment-information"
               />
               <div className={styles.assessmentIntro}>
-                <p>A developmental assessment is a structured evaluation designed to provide a deeper understanding of your child&apos;s unique strengths, developmental needs and areas of difficulty.</p>
-                <p>A comprehensive assessment explores key areas of development, including physical, social, emotional, moral and intellectual development, alongside communication, behaviour and everyday functioning.</p>
-                <p>Depending on the nature of the assessment and the individual&apos;s needs, the process may involve members of a multidisciplinary team, including behaviour analysts, psychologists, speech and language therapists, occupational therapists and special educational needs professionals.</p>
-                <p>Our assessment findings provide a foundation for personalised therapy, targeted educational intervention and practical recommendations for families and schools.</p>
+                <p>Our assessment findings provide a foundation for personalised therapy, targeted educational intervention and practical recommendations for families and schools, exploring key areas of development, including physical, social, emotional, moral and intellectual development, alongside communication, behaviour and everyday functioning.</p>
               </div>
               <div className={`${styles.detailGrid} ${styles.assessmentGrid}`}>
                 {category.detailSections.map((section, index) => (
