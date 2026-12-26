@@ -14,14 +14,14 @@
 }
 .heroHeadingRow {
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(16rem, .75fr);
+  grid-template-columns: minmax(0, 1.1fr) minmax(18rem, .9fr);
   align-items: center;
   gap: clamp(1.5rem, 5vw, 4rem);
   margin-bottom: 1.2rem;
 }
 .heroHeadingRow + .heroDescription { margin-top: 0; }
 .heroImageFrame {
-  width: min(100%, 27rem);
+  width: min(100%, 36rem);
   justify-self: end;
   overflow: hidden;
   aspect-ratio: 735 / 490;
@@ -326,7 +326,7 @@
 }
 @media (max-width: 850px) {
   .heroHeadingRow { grid-template-columns: 1fr; gap: 1.5rem; }
-  .heroImageFrame { justify-self: start; width: min(32rem, 100%); }
+  .heroImageFrame { justify-self: start; width: min(36rem, 100%); }
   .pathwayGrid {
     grid-template-columns: 1fr;
   }
