@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ButtonLink } from "@/components/ui/button-link";
 import { Container } from "@/components/ui/container";
@@ -7,6 +8,7 @@ import styles from "./services.module.css";
 
 type ServiceCategoryPageProps = {
   category: ServiceCategory;
+  heroImage?: { src: string; alt: string };
 };
 
 function renderAssessmentIcon(index: number) {
@@ -17,7 +19,7 @@ function renderAssessmentIcon(index: number) {
   return <svg {...shared}><path d="M3 5.5A2.5 2.5 0 0 1 5.5 3H12v18H5.5A2.5 2.5 0 0 0 3 23V5.5Z" /><path d="M21 5.5A2.5 2.5 0 0 0 18.5 3H12v18h6.5A2.5 2.5 0 0 1 21 23V5.5Z" /><path d="M7 7h2M15 7h2" /></svg>;
 }
 
-export function ServiceCategoryPage({ category }: ServiceCategoryPageProps) {
+export function ServiceCategoryPage({ category, heroImage }: ServiceCategoryPageProps) {
   const isAssessment = category.id === "assessment";
   const relatedCategories = category.relatedIds
     .map((id) => serviceCategories.find((service) => service.id === id))
@@ -27,8 +29,25 @@ export function ServiceCategoryPage({ category }: ServiceCategoryPageProps) {
     <main id="main-content">
       <section className={styles.hero}>
         <Container>
-          <p className="eyebrow eyebrow--on-dark">Our Services · {category.title}</p>
-          <h1>{category.heroTitle}</h1>
+          <div className={heroImage ? styles.heroHeadingRow : undefined}>
+            <div>
+              <p className="eyebrow eyebrow--on-dark">Our Services · {category.title}</p>
+              <h1>{category.heroTitle}</h1>
+            </div>
+            {heroImage && (
+              <div className={styles.heroImageFrame}>
+                <Image
+                  className={styles.heroImage}
+                  src={heroImage.src}
+                  alt={heroImage.alt}
+                  width={735}
+                  height={490}
+                  sizes="(max-width: 850px) 100vw, 32vw"
+                  preload
+                />
+              </div>
+            )}
+          </div>
           <p className={styles.heroDescription}>{category.fullDescription}</p>
           <div className={styles.heroActions}>
             <ButtonLink href={category.ctaHref} className="button-link--highlight" target="_blank" rel="noreferrer">
