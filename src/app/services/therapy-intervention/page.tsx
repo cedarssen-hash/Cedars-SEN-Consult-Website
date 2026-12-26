@@ -19,5 +19,13 @@ export const metadata: Metadata = {
 
 export default function TherapyInterventionPage() {
   if (!category) return null;
-  return <ServiceCategoryPage category={category} />;
+  return (
+    <ServiceCategoryPage
+      category={category}
+      heroImage={{
+        src: "/images/services/therapy-intervention-play-session.jpg",
+        alt: "A therapist and young child playing with colourful learning blocks.",
+      }}
+    />
+  );
 }

@@ -21,8 +21,8 @@ const routes: Record<string, RouteInfo> = {
     kind: "about",
   },
   "who-we-work-with": {
-    title: "Who We Work With",
-    description: "Information for families, K–12 schools, children's hospitals and healthcare professionals.",
+    title: "Empowering Families. Enabling Inclusive Education. Advancing Developmental Care.",
+    description: "We help families understand and support their child's unique needs, equip schools to create inclusive learning environments where every learner can thrive, and partner with healthcare professionals to deliver comprehensive interventions for children and individuals with special needs.",
     kind: "audiences",
   },
   "who-we-work-with/families": {
@@ -62,7 +62,7 @@ const routes: Record<string, RouteInfo> = {
   },
   "privacy-policy": {
     title: "Privacy Policy",
-    description: "A draft notice explaining how Cedars handles contact enquiries and links to external services.",
+    description: "Cedars Special Needs Consult's privacy policy for website visitors and enquiries.",
     kind: "privacy",
   },
   faqs: {
@@ -127,13 +127,20 @@ const programmeItems = [
     eyebrow: "Parent learning",
     description: "A parent-focused webinar programme about child development, behaviour, parenting and related topics.",
     detail: "The Parent's Playbook shares parent-focused learning. Programme dates, topics, speakers and registration details will be shared when confirmed.",
+    upcomingEvent: null,
   },
   {
     route: "programmes/quarterly-outreach",
     title: "Quarterly Outreach",
     eyebrow: "Community awareness",
     description: "An awareness and community outreach initiative offering information and free consultation opportunities.",
-    detail: "Quarterly Outreach is an awareness and community outreach initiative. Upcoming dates, locations and participation details will be shared when confirmed.",
+    detail: "Quarterly Outreach is an awareness and community outreach initiative offering information and free consultation opportunities. The next event is listed below.",
+    upcomingEvent: {
+      title: "Free Family Consultation Outreach",
+      date: "8–9 January 2027",
+      location: "Suit 9 Legislative Arcade, Irewolede, Off Yidi Road, Ilorin, Kwara State.",
+      url: "https://luma.com/1mb71vc8",
+    },
   },
 ];
 
@@ -288,8 +295,8 @@ function AudienceIndex() {
       <Container>
         <div className={styles.sectionHeading}>
           <p className={styles.kicker}>Choose a starting point</p>
-          <h2>Information for the people around every learner.</h2>
-          <p>Explore information and support options relevant to your family, school or healthcare setting.</p>
+          <h2>The Right Support. The Right Partnership. Meaningful Progress.</h2>
+          <p>We provide tailored solutions that empower families, strengthen inclusive education and support healthcare professionals in addressing developmental, behavioural and learning needs.</p>
         </div>
         <div className={styles.cardGrid}>
           {audienceItems.map((audience, index) => (
@@ -372,7 +379,7 @@ function ProgrammesIndex() {
           <div className={styles.sectionHeading}>
             <p className={styles.kicker}>Programmes</p>
             <h2>Learning and connection for families and communities.</h2>
-            <p>Explore Cedars programmes. Dates, locations and registration details will be shared when confirmed.</p>
+            <p>Explore Cedars programmes and their current updates.</p>
           </div>
           <div className={styles.cardGrid}>
             {programmeItems.map((item, index) => (
@@ -381,6 +388,14 @@ function ProgrammesIndex() {
                 <span className={styles.number}>{String(index + 1).padStart(2, "0")}</span>
                 <h3>{item.title}</h3>
                 <p>{item.description}</p>
+                {item.upcomingEvent && (
+                  <div className={styles.notice}>
+                    <h4>{item.upcomingEvent.title}</h4>
+                    <p><strong>Date:</strong> {item.upcomingEvent.date}</p>
+                    <p><strong>Location:</strong> {item.upcomingEvent.location}</p>
+                    <a className={styles.cardLink} href={item.upcomingEvent.url} target="_blank" rel="noreferrer">View event and register on Luma <span aria-hidden="true">→</span></a>
+                  </div>
+                )}
                 <Link className={styles.cardLink} href={"/" + item.route}>Programme information <span aria-hidden="true">→</span></Link>
               </article>
             ))}
@@ -411,10 +426,19 @@ function ProgrammeContent({ path }: { path: string }) {
             <h2>{programme.title}</h2>
             <p>{programme.detail}</p>
           </div>
-          <div className={styles.notice}>
-            <h3>Programme details</h3>
-            <p>Dates, topics, speakers, locations and registration information will be shared once confirmed.</p>
-          </div>
+          {programme.upcomingEvent ? (
+            <div className={styles.notice}>
+              <h3>Upcoming event: {programme.upcomingEvent.title}</h3>
+              <p><strong>Date:</strong> {programme.upcomingEvent.date}</p>
+              <p><strong>Location:</strong> {programme.upcomingEvent.location}</p>
+              <a className={styles.cardLink} href={programme.upcomingEvent.url} target="_blank" rel="noreferrer">View event and register on Luma <span aria-hidden="true">→</span></a>
+            </div>
+          ) : (
+            <div className={styles.notice}>
+              <h3>Programme details</h3>
+              <p>Dates, topics, speakers, locations and registration information will be shared once confirmed.</p>
+            </div>
+          )}
         </Container>
       </section>
       <section className={styles.sectionAlt}>
@@ -559,19 +583,99 @@ function PrivacyPolicyContent() {
     <section className={styles.section}>
       <Container>
         <article className={styles.prose}>
-          <div className={styles.privacyDraft} role="note">
-            <strong>Draft for Cedars review.</strong> This notice is a working draft and needs Cedars&apos; review before it is treated as the final privacy policy.
-          </div>
-          <h2>Information you choose to share</h2>
-          <p>The enquiry forms ask for your name, email address, a message and, optionally, your phone number. The institutional form also asks for a school or institution name. Please do not send sensitive child medical or developmental records through a general enquiry.</p>
-          <h2>How enquiries are handled</h2>
-          <p>When you submit a form, the information is sent through Resend to Cedars at Cedars.sen@gmail.com so the team can respond. The website does not save enquiry details in a website database. To limit spam, the form endpoint also checks the sender&apos;s network address against a short-lived in-memory rate limit; that address is not included in the enquiry email. Cedars and the services used to deliver and receive email may retain copies under their own systems and policies. Their retention periods and access practices need confirmation from Cedars.</p>
-          <h2>Other ways to contact Cedars</h2>
-          <p>The site also provides links to WhatsApp, phone, email and Google Maps. Choosing one of these links takes you to the relevant service or application, which handles information under its own privacy practices.</p>
-          <h2>Your questions</h2>
-          <p>For questions about an enquiry you have sent or this draft notice, contact Cedars using the details on the <Link href="/contact">Contact Us page</Link>.</p>
-          <h2>Details to confirm before publication</h2>
-          <p>Cedars should confirm the appropriate contact for privacy requests, how long enquiry emails are kept, who may access them, and any applicable legal or regulatory requirements before approving this notice.</p>
+          <p><strong>Last updated:</strong> December 26, 2026</p>
+          <p>At Cedars Special Needs Consult, we respect your privacy and are committed to protecting your personal information. This Privacy Policy explains how we collect, use and protect information when you visit our website or engage with us through our online services.</p>
+
+          <h2>1. Information We Collect</h2>
+          <p>When you visit our website, submit an enquiry, request a consultation or contact our team, we may collect the following information:</p>
+          <ul>
+            <li>Full name.</li>
+            <li>Email address.</li>
+            <li>Telephone number.</li>
+            <li>Professional designation or occupation.</li>
+            <li>School or organisation details, where applicable.</li>
+            <li>Service interests and enquiry details.</li>
+            <li>Information you voluntarily provide through our website forms.</li>
+          </ul>
+          <p>We may also collect technical information, such as your IP address, browser type, device information and website usage data, to support website functionality and security.</p>
+
+          <h2>2. How We Use Your Information</h2>
+          <p>We use the information collected through our website to:</p>
+          <ul>
+            <li>Respond to enquiries and provide information about our services.</li>
+            <li>Process consultation and appointment requests.</li>
+            <li>Respond to school consultancy and institutional enquiries.</li>
+            <li>Facilitate professional referral enquiries from healthcare practitioners.</li>
+            <li>Manage registrations for workshops, webinars and outreach programmes.</li>
+            <li>Improve our website functionality and user experience.</li>
+            <li>Maintain website security and prevent misuse.</li>
+            <li>Comply with applicable legal and regulatory obligations.</li>
+          </ul>
+          <p>We process personal information on appropriate lawful grounds in accordance with the Nigeria Data Protection Act 2023, including consent, responding to service requests, legitimate interests and legal obligations, where applicable.</p>
+
+          <h2>3. Children&apos;s Privacy and Sensitive Information</h2>
+          <p>As an organisation supporting children and individuals with special educational needs, we recognise the importance of protecting children&apos;s privacy and sensitive personal information.</p>
+          <p>Our website enquiry forms are intended for parents, guardians, caregivers, educators, healthcare professionals and other authorised adults.</p>
+          <p>Please do not submit confidential medical records, diagnostic reports, assessment documents or detailed personal information about a child through our general website forms.</p>
+          <p>Where such information is required for assessment or intervention services, our team will provide guidance on an appropriate method of submission.</p>
+          <p>Information collected during formal assessments, therapy and educational interventions is subject to separate privacy and confidentiality arrangements.</p>
+
+          <h2>4. Information Sharing</h2>
+          <p>We do not sell or rent your personal information.</p>
+          <p>We may share information with authorised personnel and trusted third-party service providers where necessary to operate our website, respond to enquiries or deliver requested services.</p>
+          <p>These may include website hosting, email delivery, communication and event registration service providers.</p>
+          <p>We may also disclose information where required by law or necessary to protect the rights, safety and welfare of individuals.</p>
+          <p>Where service providers process personal information outside Nigeria, applicable data protection requirements and safeguards will apply.</p>
+
+          <h2>5. Cookies and Website Analytics</h2>
+          <p>Our website may use cookies and similar technologies to:</p>
+          <ul>
+            <li>Support essential website functionality.</li>
+            <li>Remember user preferences.</li>
+            <li>Understand website usage.</li>
+            <li>Improve website performance and user experience.</li>
+          </ul>
+          <p>Where non-essential cookies are used and consent is required, we will request your consent before activating them.</p>
+          <p>You may manage your cookie preferences through available website controls or your browser settings.</p>
+
+          <h2>6. Third-Party Links</h2>
+          <p>Our website may contain links to external platforms, including WhatsApp, Instagram, LinkedIn, X (formerly Twitter) and event registration platforms.</p>
+          <p>These platforms operate under their own privacy policies. We encourage you to review their privacy practices before providing personal information.</p>
+
+          <h2>7. Marketing and Communications</h2>
+          <p>Where you have provided appropriate consent, we may send you information about our services, educational resources, webinars, workshops and community outreach programmes.</p>
+          <p>You may opt out of promotional communications at any time by contacting us or using an available unsubscribe option.</p>
+
+          <h2>8. Data Security and Retention</h2>
+          <p>We take reasonable technical and organisational measures to protect your personal information against unauthorised access, disclosure, misuse and loss.</p>
+          <p>Personal information collected through our website is retained only for as long as necessary to fulfil the purpose for which it was collected, respond to your requests and comply with applicable legal obligations.</p>
+          <p>While we take reasonable precautions, no method of electronic transmission or storage is completely secure.</p>
+
+          <h2>9. Your Privacy Rights</h2>
+          <p>In accordance with the Nigeria Data Protection Act 2023, you have the right, subject to applicable legal conditions, to:</p>
+          <ul>
+            <li>Request access to your personal information.</li>
+            <li>Request correction of inaccurate or incomplete information.</li>
+            <li>Request deletion of your personal information.</li>
+            <li>Object to or request restrictions on certain processing activities.</li>
+            <li>Request data portability, where applicable.</li>
+            <li>Withdraw consent where processing is based on consent.</li>
+            <li>Exercise applicable rights concerning automated decision-making.</li>
+            <li>Lodge a complaint with the Nigeria Data Protection Commission (NDPC).</li>
+          </ul>
+          <p>To exercise any of these rights, please contact us using the details below.</p>
+
+          <h2>10. Changes to This Privacy Policy</h2>
+          <p>We may update this Privacy Policy periodically to reflect changes to our website, services or applicable legal requirements.</p>
+          <p>Any updates will be published on this page with a revised date.</p>
+
+          <h2>11. Contact Us</h2>
+          <p>If you have questions, concerns or requests regarding this Privacy Policy or the handling of your personal information, please contact us.</p>
+          <p><strong>Cedars Special Needs Consult</strong></p>
+          <p>Ilorin, Kwara State, Nigeria.</p>
+          <p><strong>Email:</strong> cedars.sen@gmail.com</p>
+          <p><strong>Telephone:</strong> +234 813 561 8486</p>
+          <p>You may also contact the Nigeria Data Protection Commission at <a href="https://ndpc.gov.ng">www.ndpc.gov.ng</a>.</p>
         </article>
       </Container>
     </section>

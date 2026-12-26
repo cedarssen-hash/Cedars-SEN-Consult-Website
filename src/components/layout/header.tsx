@@ -2,6 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { ButtonLink } from "@/components/ui/button-link";
 import { ServicesMenu } from "@/components/services/services-menu";
+import { MobileMenu } from "@/components/layout/mobile-menu";
+import { consultationBookingUrl } from "@/data/services";
 
 const navigation = [
   { label: "Who We Work With", href: "/who-we-work-with" },
@@ -24,7 +26,7 @@ function NavigationLinks({ mobile = false }: { mobile?: boolean }) {
       ))}
       {mobile && (
         <Link className="mobile-whatsapp-link" href={whatsappUrl} target="_blank" rel="noreferrer">
-          Chat on WhatsApp
+          Chat on WhatsApp <span className="sr-only">(opens in a new tab)</span>
         </Link>
       )}
     </>
@@ -50,20 +52,14 @@ export function Header() {
           <NavigationLinks />
         </nav>
         <div className="header-actions">
-          <ButtonLink href="/contact" className="header-booking">Book a consultation</ButtonLink>
+          <ButtonLink href={consultationBookingUrl} className="header-booking" target="_blank" rel="noreferrer">Book a consultation</ButtonLink>
           <Link className="header-whatsapp" href={whatsappUrl} target="_blank" rel="noreferrer">
-            Chat on WhatsApp
+            Chat on WhatsApp <span className="sr-only">(opens in a new tab)</span>
           </Link>
         </div>
-        <details className="mobile-menu">
-          <summary aria-label="Open navigation menu">
-            <span className="menu-glyph" aria-hidden="true"><span /></span>
-            <span className="sr-only">Menu</span>
-          </summary>
-          <nav className="mobile-nav" aria-label="Mobile navigation">
-            <NavigationLinks mobile />
-          </nav>
-        </details>
+        <MobileMenu>
+          <NavigationLinks mobile />
+        </MobileMenu>
       </div>
     </header>
   );

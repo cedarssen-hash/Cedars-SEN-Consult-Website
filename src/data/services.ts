@@ -25,6 +25,8 @@ export type ServiceCategory = {
   detailSections?: ServiceDetailSection[];
 };
 
+export const consultationBookingUrl = "https://cal.com/cedarsconsult/consultation-virtual";
+
 export function createWhatsAppHref(subject = "") {
   const enquiry = subject
     ? "Hello Cedars Special Needs Consult, I would like to enquire about " + subject + "."
@@ -42,7 +44,7 @@ export const serviceCategories: ServiceCategory[] = [
     fullDescription: "Personalised, evidence-based therapeutic and educational interventions designed to support communication, behaviour, emotional regulation, learning, social participation and everyday independence.",
     heroTitle: "Personalised Therapy. Meaningful Development.",
     ctaLabel: "Schedule a Consultation",
-    ctaHref: createWhatsAppHref("Therapy & Intervention"),
+    ctaHref: consultationBookingUrl,
     offerings: [
       {
         id: "aba",
@@ -100,7 +102,7 @@ export const serviceCategories: ServiceCategory[] = [
     fullDescription: "Comprehensive assessments designed to identify individual strengths, developmental challenges, behavioural needs and learning difficulties, providing a clear foundation for personalised therapy, educational intervention and appropriate support.",
     heroTitle: "From Insight to Impact.",
     ctaLabel: "Schedule an Assessment Consultation",
-    ctaHref: createWhatsAppHref("an assessment consultation"),
+    ctaHref: consultationBookingUrl,
     offerings: [
       {
         id: "assessment",
@@ -112,24 +114,20 @@ export const serviceCategories: ServiceCategory[] = [
     relatedIds: ["therapy-intervention", "pmt-workshops", "inclusion-consulting-iep"],
     detailSections: [
       {
-        heading: "Understanding Individual Strengths and Challenges",
-        body: "Assessments are designed to identify individual strengths, developmental challenges, behavioural needs and learning difficulties.",
+        heading: "Developmental Assessment",
+        body: "A comprehensive evaluation of a child's developmental milestones, abilities and overall functioning. It helps identify developmental delays, communication difficulties, social interaction challenges and areas requiring specialised support.",
       },
       {
-        heading: "Our Assessment Approach",
-        body: "Assessment findings provide a clear foundation for personalised therapy, educational intervention and appropriate support.",
+        heading: "Sensory Assessment",
+        body: "An evaluation of how an individual processes and responds to sensory information, including sound, touch, movement, light and other environmental stimuli. It helps identify sensory processing difficulties that may affect attention, emotional regulation, behaviour, learning and participation in everyday activities.",
       },
       {
-        heading: "What to Expect from an Assessment",
-        body: "Contact Cedars to ask about the assessment service and the next step for your needs.",
+        heading: "Behavioural Assessment",
+        body: "A structured evaluation designed to understand an individual's behaviour, the factors influencing it and the underlying needs that behaviour may communicate. The findings guide the development of personalised, evidence-based behavioural interventions that promote functional skills, emotional regulation, positive behaviour and independence.",
       },
       {
-        heading: "Assessment Findings and Recommendations",
-        body: "Assessment services help families, educators and healthcare professionals better understand developmental and learning needs.",
-      },
-      {
-        heading: "Identifying Appropriate Intervention Pathways",
-        body: "Assessment can help identify appropriate pathways for intervention and support.",
+        heading: "Academic Assessment",
+        body: "A psychoeducational assessment can help identify learning difficulties in individuals of all ages, from young children to adults. It explores cognitive abilities, academic performance, attention, memory, information processing and learning needs. It can help identify difficulties associated with dyslexia, dyscalculia, dysgraphia and other learning challenges. The findings inform targeted educational interventions, Individualised Education Plans (IEPs) and appropriate learning accommodations.",
       },
     ],
   },

@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import Link from "next/link";
-import { createWhatsAppHref, serviceCategories } from "@/data/services";
+import { consultationBookingUrl, serviceCategories } from "@/data/services";
 import styles from "./services-menu.module.css";
 
 type ServicesMenuProps = {
@@ -65,7 +65,7 @@ export function ServicesMenu({ mode }: ServicesMenuProps) {
           <Link className={styles.mobileViewAll} href="/services">
             View all services
           </Link>
-          <Link className={styles.mobileConsultation} href={createWhatsAppHref("a consultation")} target="_blank" rel="noreferrer">
+          <Link className={styles.mobileConsultation} href={consultationBookingUrl} target="_blank" rel="noreferrer">
             Not sure where to start? Schedule a consultation
           </Link>
         </div>
@@ -104,7 +104,7 @@ export function ServicesMenu({ mode }: ServicesMenuProps) {
             <p>Speak with our team about your developmental, educational or institutional needs.</p>
           </div>
           <div className={styles.menuFooterActions}>
-            <Link href={createWhatsAppHref("a consultation")} target="_blank" rel="noreferrer" onClick={() => { if (desktopMenu.current) desktopMenu.current.open = false; }}>
+            <Link href={consultationBookingUrl} target="_blank" rel="noreferrer" onClick={() => { if (desktopMenu.current) desktopMenu.current.open = false; }}>
               Schedule a consultation
             </Link>
             <Link href="/services" onClick={() => { if (desktopMenu.current) desktopMenu.current.open = false; }}>

@@ -12,6 +12,29 @@
   letter-spacing: -.04em;
   line-height: 1.08;
 }
+.heroHeadingRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(18rem, .9fr);
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 4rem);
+  margin-bottom: 1.2rem;
+}
+.heroHeadingRow + .heroDescription { margin-top: 0; }
+.heroImageFrame {
+  width: min(100%, 36rem);
+  justify-self: end;
+  overflow: hidden;
+  aspect-ratio: 735 / 490;
+  border: 1px solid rgb(255 255 255 / 40%);
+  border-radius: 1rem;
+  box-shadow: 0 16px 36px rgb(0 0 0 / 18%);
+}
+.heroImage {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
 .heroDescription {
   max-width: 48rem;
   margin: 1.2rem 0 1.6rem;
@@ -302,6 +325,8 @@
   font-size: .94rem;
 }
 @media (max-width: 850px) {
+  .heroHeadingRow { grid-template-columns: 1fr; gap: 1.5rem; }
+  .heroImageFrame { justify-self: start; width: min(36rem, 100%); }
   .pathwayGrid {
     grid-template-columns: 1fr;
   }
@@ -323,4 +348,46 @@
     align-items: flex-start;
     flex-direction: column;
   }
+}
+
+.assessmentIntro {
+  max-width: 58rem;
+  margin: 1.5rem 0 2rem;
+}
+.assessmentIntro p {
+  margin: 0 0 1rem;
+  color: var(--charcoal-muted);
+  line-height: 1.75;
+}
+.assessmentIntro p:last-child { margin-bottom: 0; }
+.assessmentGrid { gap: 1rem; }
+.assessmentCard {
+  padding: clamp(1.25rem, 2.8vw, 1.8rem);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--sage);
+  border-radius: .85rem;
+  background: var(--white);
+  box-shadow: var(--shadow-soft);
+}
+.assessmentCardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+.assessmentIcon {
+  display: grid;
+  place-items: center;
+  width: 2.8rem;
+  height: 2.8rem;
+  border-radius: 50%;
+  background: var(--sage-light);
+  color: var(--forest);
+}
+.assessmentIcon svg { display: block; }
+.assessmentNumber {
+  color: var(--amber-deep);
+  font-size: .82rem;
+  font-weight: 800;
+  letter-spacing: .08em;
 }

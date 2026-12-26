@@ -7,6 +7,7 @@ on:
   pull_request:
     branches:
       - main
+      - codex/phase-6-resources-seo
   workflow_dispatch:
 
 permissions:
