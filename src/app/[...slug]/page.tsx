@@ -583,10 +583,7 @@ function PrivacyPolicyContent() {
     <section className={styles.section}>
       <Container>
         <article className={styles.prose}>
-          <div className={styles.privacyDraft} role="note">
-            <strong>Draft for Cedars review.</strong> This policy remains a draft until Cedars completes its review.
-          </div>
-          <p><strong>Last updated:</strong> [Insert publication date]</p>
+          <p><strong>Last updated:</strong> December 26, 2026</p>
           <p>At Cedars Special Needs Consult, we respect your privacy and are committed to protecting your personal information. This Privacy Policy explains how we collect, use and protect information when you visit our website or engage with us through our online services.</p>
 
           <h2>1. Information We Collect</h2>
