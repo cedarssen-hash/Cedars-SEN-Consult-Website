@@ -3,7 +3,7 @@ import { ButtonLink } from "@/components/ui/button-link";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { ServicesExplorer } from "@/components/services/services-explorer";
-import { createWhatsAppHref } from "@/data/services";
+import { consultationBookingUrl, createWhatsAppHref } from "@/data/services";
 import styles from "@/components/services/services.module.css";
 
 export const metadata: Metadata = {
@@ -31,7 +31,7 @@ export default function ServicesPage() {
             Our services are organised into four core categories, enabling individuals, families, educational institutions and healthcare professionals to access the support that best meets their needs.
           </p>
           <div className={styles.heroActions}>
-            <ButtonLink href={createWhatsAppHref("a consultation")} className="button-link--highlight" target="_blank" rel="noreferrer">
+            <ButtonLink href={consultationBookingUrl} className="button-link--highlight" target="_blank" rel="noreferrer">
               Schedule a Consultation
             </ButtonLink>
             <a className={styles.heroLink} href="#all-services">Explore Our Services</a>

@@ -25,6 +25,8 @@ export type ServiceCategory = {
   detailSections?: ServiceDetailSection[];
 };
 
+export const consultationBookingUrl = "https://cal.com/cedarsconsult/consultation-virtual";
+
 export function createWhatsAppHref(subject = "") {
   const enquiry = subject
     ? "Hello Cedars Special Needs Consult, I would like to enquire about " + subject + "."
@@ -42,7 +44,7 @@ export const serviceCategories: ServiceCategory[] = [
     fullDescription: "Personalised, evidence-based therapeutic and educational interventions designed to support communication, behaviour, emotional regulation, learning, social participation and everyday independence.",
     heroTitle: "Personalised Therapy. Meaningful Development.",
     ctaLabel: "Schedule a Consultation",
-    ctaHref: createWhatsAppHref("Therapy & Intervention"),
+    ctaHref: consultationBookingUrl,
     offerings: [
       {
         id: "aba",
@@ -100,7 +102,7 @@ export const serviceCategories: ServiceCategory[] = [
     fullDescription: "Comprehensive assessments designed to identify individual strengths, developmental challenges, behavioural needs and learning difficulties, providing a clear foundation for personalised therapy, educational intervention and appropriate support.",
     heroTitle: "From Insight to Impact.",
     ctaLabel: "Schedule an Assessment Consultation",
-    ctaHref: createWhatsAppHref("an assessment consultation"),
+    ctaHref: consultationBookingUrl,
     offerings: [
       {
         id: "assessment",

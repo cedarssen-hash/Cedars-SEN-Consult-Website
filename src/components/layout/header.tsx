@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ButtonLink } from "@/components/ui/button-link";
 import { ServicesMenu } from "@/components/services/services-menu";
 import { MobileMenu } from "@/components/layout/mobile-menu";
+import { consultationBookingUrl } from "@/data/services";
 
 const navigation = [
   { label: "Who We Work With", href: "/who-we-work-with" },
@@ -51,7 +52,7 @@ export function Header() {
           <NavigationLinks />
         </nav>
         <div className="header-actions">
-          <ButtonLink href="/contact" className="header-booking">Book a consultation</ButtonLink>
+          <ButtonLink href={consultationBookingUrl} className="header-booking" target="_blank" rel="noreferrer">Book a consultation</ButtonLink>
           <Link className="header-whatsapp" href={whatsappUrl} target="_blank" rel="noreferrer">
             Chat on WhatsApp <span className="sr-only">(opens in a new tab)</span>
           </Link>

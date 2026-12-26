@@ -4,7 +4,7 @@ import Image from "next/image";
 import { ButtonLink } from "@/components/ui/button-link";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
-import { serviceCategories } from "@/data/services";
+import { consultationBookingUrl, serviceCategories } from "@/data/services";
 
 export const metadata: Metadata = {
   title: "Holistic Care for your Child's Developmental Journey.",
@@ -94,7 +94,7 @@ export default function HomePage() {
                 Evidence-based therapy, intervention and inclusion consultancy to empower individuals, strengthen families and build inclusive learning environments for children.
               </p>
               <div className="button-row">
-                <ButtonLink href={whatsappUrl} className="button-link--highlight" target="_blank" rel="noreferrer">
+                <ButtonLink href={consultationBookingUrl} className="button-link--highlight" target="_blank" rel="noreferrer">
                   Book a consultation
                 </ButtonLink>
                 <ButtonLink href="#services" variant="secondary" className="button-link--on-dark">
